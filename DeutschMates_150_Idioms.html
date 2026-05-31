@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeutschMates · 150 Deutsche Redewendungen</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#1A1A1A; --red:#CC0000; --gold:#F5A623; --darkgray:#2D2D2D;
+  --midgray:#555; --line:#E2E2E2; --blue:#1A3A5C; --green:#2E7D32;
+  --cream:#FFF9F0; --redlight:#FFF1F1; --bluelight:#EEF4FB; --greenlight:#F1FAF1;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#f1f1f3;color:var(--darkgray);
+  font-family:"Segoe UI",Calibri,Arial,sans-serif;-webkit-font-smoothing:antialiased;}
+.page{max-width:880px;margin:0 auto;padding:22px 26px 70px;background:#fff;min-height:100vh;}
+.fa{font-family:"Vazirmatn","Tahoma","Segoe UI",sans-serif;direction:rtl;unicode-bidi:isolate;}
+button{font-family:inherit;cursor:pointer;}
+
+/* COVER */
+.cover{background:var(--black);color:#fff;border-radius:14px;padding:42px 38px 34px;margin-bottom:16px;position:relative;overflow:hidden;}
+.cover:before{content:"";position:absolute;top:0;left:0;right:0;height:8px;
+  background:linear-gradient(90deg,var(--black) 0,var(--black) 40%,var(--red) 40%,var(--red) 75%,var(--gold) 75%);}
+.cover .brand{font-size:15px;letter-spacing:5px;font-weight:700;}
+.cover .brand b{color:var(--red);}
+.cover h1{font-size:38px;line-height:1.08;margin:16px 0 8px;font-weight:800;}
+.cover h1 .accent{color:var(--red);}
+.cover .sub{color:#dadada;font-size:16px;margin:2px 0;}
+.cover .sub.fa{font-size:17px;color:#cfcfcf;margin-top:8px;}
+.cover .stats{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap;}
+.cover .stat{flex:1;min-width:110px;border-radius:10px;padding:14px 8px;text-align:center;}
+.cover .stat .num{font-size:30px;font-weight:800;line-height:1;}
+.cover .stat .lbl{font-size:11px;letter-spacing:.5px;margin-top:6px;opacity:.92;}
+.s-red{background:var(--red);} .s-gold{background:var(--gold);color:#1a1a1a;} .s-blue{background:var(--blue);} .s-blue .num{color:var(--gold);}
+
+/* TELEGRAM */
+.tg{display:flex;align-items:center;gap:12px;justify-content:center;background:linear-gradient(90deg,#229ED9,#1c7fb0);
+  color:#fff;border-radius:12px;padding:13px 18px;margin-bottom:18px;text-decoration:none;font-weight:600;box-shadow:0 2px 6px rgba(34,158,217,.3);}
+.tg svg{flex:none;} .tg .h{font-size:16px;} .tg .h b{font-weight:800;} .tg .s{font-size:12.5px;opacity:.9;display:block;font-weight:500;}
+
+/* HOW TO */
+.howto{border:1px solid var(--line);border-left:5px solid var(--gold);background:var(--cream);border-radius:10px;padding:16px 20px;margin-bottom:18px;}
+.howto h3{margin:0 0 6px;color:var(--black);font-size:17px;}
+.howto p{margin:5px 0;font-size:14px;line-height:1.55;color:#444;}
+.howto .note{font-size:12.5px;color:#777;margin-top:8px;}
+
+/* CONTROLS */
+.controls{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:12px 0 10px;margin-bottom:10px;}
+.modes{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}
+.modes button{border:1.5px solid var(--line);background:#fff;color:var(--midgray);border-radius:22px;padding:8px 16px;font-size:13.5px;font-weight:700;}
+.modes button.on{background:var(--black);color:#fff;border-color:var(--black);}
+.search{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px;margin-bottom:9px;}
+.search:focus{outline:none;border-color:var(--red);}
+.chips{display:flex;gap:6px;flex-wrap:wrap;}
+.chips .chip{border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:4px 11px;font-size:11.5px;font-weight:700;color:#555;}
+.chips .chip.on{color:#fff;border-color:transparent;}
+.chips .lvl.on{background:var(--blue);} .chips .reg.on{background:var(--gold);color:#1a1a1a;}
+.chips .sep{width:1px;background:var(--line);margin:0 4px;}
+
+/* SECTION */
+.sec{margin:24px 0 12px;display:flex;align-items:center;gap:11px;}
+.sec .bar{width:6px;height:24px;border-radius:3px;}
+.sec h2{margin:0;font-size:19px;color:var(--black);font-weight:800;}
+.sec .cnt{font-size:12px;color:var(--midgray);font-weight:600;}
+
+/* CARD */
+.card{border:1px solid var(--line);border-radius:11px;overflow:hidden;margin:0 0 14px;break-inside:avoid;page-break-inside:avoid;}
+.card .head{background:var(--black);color:#fff;padding:10px 15px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;}
+.card .head .nr{font-size:12px;color:var(--gold);font-weight:700;}
+.card .head .de{font-size:17.5px;font-weight:800;flex:1;min-width:60%;}
+.card .head .badge{font-size:10px;font-weight:800;padding:2px 8px;border-radius:20px;color:#fff;letter-spacing:.3px;}
+.card .head .lvl{background:#3a3a3a;border:1px solid #555;}
+.card .body{padding:12px 15px;}
+.gloss{font-size:12.5px;color:var(--midgray);font-style:italic;margin:0 0 8px;}
+.trow{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:9px;}
+.trow .t{font-size:14px;line-height:1.45;}
+.tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.4px;padding:1px 6px;border-radius:4px;margin-right:6px;vertical-align:middle;}
+.tag-en{background:var(--redlight);color:var(--red);} .tag-fa{background:var(--cream);color:#9a6a00;}
+.t.fa{font-size:15.5px;line-height:1.7;}
+.etym{font-size:12.5px;line-height:1.5;color:#6a4a1a;background:#FFFBF2;border:1px dashed #E8C98A;border-radius:7px;padding:7px 11px;margin:0 0 9px;}
+.etym b{color:#9a6a00;}
+.dia{background:var(--bluelight);border-left:4px solid var(--blue);border-radius:7px;padding:8px 12px;margin:0 0 9px;}
+.dia .dl{font-size:13.5px;line-height:1.5;margin:3px 0;color:#243b52;}
+.dia .dl .sp{color:var(--red);font-weight:700;margin-right:5px;}
+.use{font-size:12.5px;line-height:1.5;color:#33502f;background:var(--greenlight);border-radius:7px;padding:7px 12px;}
+.use .lbl{font-weight:700;color:var(--green);}
+.reg{display:inline-block;font-size:10px;font-weight:800;padding:1px 8px;border-radius:20px;margin-left:6px;}
+.reg.f{background:#e7eef7;color:#1A3A5C;} .reg.n{background:#eef0f0;color:#555;} .reg.u{background:#fdeecf;color:#9a6a00;}
+
+/* MINI QUIZ */
+.qz{margin-top:10px;border-top:1px dashed var(--line);padding-top:9px;}
+.qz .qbtn{background:#fff;border:1.5px solid var(--red);color:var(--red);border-radius:8px;padding:6px 13px;font-size:12.5px;font-weight:700;}
+.qz .qbox{display:none;margin-top:9px;}
+.qz.open .qbox{display:block;}
+.qz .qq{font-size:13px;font-weight:700;color:var(--black);margin-bottom:7px;}
+.qz .opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fafafa;border-radius:8px;padding:8px 11px;font-size:13px;margin:5px 0;color:#333;}
+.qz .opt:hover{border-color:#bbb;}
+.qz .opt.ok{background:#e7f6e7;border-color:var(--green);color:#1b5e20;font-weight:700;}
+.qz .opt.no{background:#fdecec;border-color:var(--red);color:#a31515;}
+.qz .fb{font-size:12.5px;margin-top:6px;font-weight:700;}
+
+/* FLASHCARDS */
+#flash{display:none;}
+.fc-wrap{max-width:540px;margin:18px auto;text-align:center;}
+.fc-prog{font-size:13px;color:var(--midgray);margin-bottom:12px;font-weight:600;}
+.fc-prog b{color:var(--green);}
+.fcard{border:1px solid var(--line);border-radius:16px;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:30px 26px;box-shadow:0 4px 14px rgba(0,0,0,.07);cursor:pointer;user-select:none;background:#fff;}
+.fcard .lvlt{font-size:11px;font-weight:800;color:#fff;background:var(--blue);padding:2px 9px;border-radius:20px;margin-bottom:14px;}
+.fcard .front{font-size:26px;font-weight:800;color:var(--black);line-height:1.2;}
+.fcard .hint{font-size:12px;color:#aaa;margin-top:16px;}
+.fcard .back .en{font-size:18px;color:var(--red);font-weight:700;margin-bottom:8px;}
+.fcard .back .gl{font-size:13.5px;color:var(--midgray);font-style:italic;margin-bottom:8px;}
+.fcard .back .fa{font-size:18px;color:#9a6a00;}
+.fc-btns{display:flex;gap:12px;margin-top:16px;}
+.fc-btns button{flex:1;border:none;border-radius:10px;padding:13px;font-size:14px;font-weight:800;color:#fff;}
+.fc-again{background:var(--gold);color:#1a1a1a;} .fc-known{background:var(--green);}
+.fc-reset{background:none;border:1.5px solid var(--line);color:var(--midgray);border-radius:10px;padding:9px 16px;font-weight:700;margin-top:14px;}
+
+/* EXAM */
+#exam{display:none;}
+.ex-wrap{max-width:600px;margin:18px auto;}
+.ex-start{text-align:center;border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--cream);}
+.ex-start h3{margin:0 0 6px;font-size:20px;color:var(--black);}
+.ex-start p{font-size:13.5px;color:#555;margin:6px 0 16px;}
+.ex-len{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.ex-len button{border:1.5px solid var(--red);background:#fff;color:var(--red);border-radius:10px;padding:11px 20px;font-weight:800;font-size:14px;}
+.ex-len button:hover{background:var(--red);color:#fff;}
+.ex-bar{height:8px;background:#eee;border-radius:5px;overflow:hidden;margin-bottom:6px;}
+.ex-bar i{display:block;height:100%;background:var(--red);width:0;transition:width .25s;}
+.ex-meta{display:flex;justify-content:space-between;font-size:12.5px;color:var(--midgray);font-weight:700;margin-bottom:14px;}
+.ex-q{border:1px solid var(--line);border-radius:14px;padding:22px;}
+.ex-q .qt{font-size:13px;color:var(--midgray);margin-bottom:4px;}
+.ex-q .qd{font-size:23px;font-weight:800;color:var(--black);margin-bottom:16px;line-height:1.2;}
+.ex-q .opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fafafa;border-radius:10px;padding:13px 15px;font-size:14.5px;margin:8px 0;color:#333;}
+.ex-q .opt:hover{border-color:#bbb;} .ex-q .opt.ok{background:#e7f6e7;border-color:var(--green);color:#1b5e20;font-weight:700;}
+.ex-q .opt.no{background:#fdecec;border-color:var(--red);color:#a31515;}
+.ex-next{margin-top:14px;width:100%;border:none;background:var(--black);color:#fff;border-radius:10px;padding:13px;font-size:14px;font-weight:800;display:none;}
+.ex-result{text-align:center;border:1px solid var(--line);border-radius:14px;padding:30px;}
+.ex-result .big{font-size:48px;font-weight:800;color:var(--red);}
+.ex-result .msg{font-size:16px;color:var(--black);margin:8px 0 18px;font-weight:700;}
+
+.empty{text-align:center;color:#999;padding:40px;font-size:15px;}
+
+/* CTA + FOOTER */
+.cta{background:var(--black);color:#fff;border-radius:14px;padding:26px 28px;text-align:center;margin:30px 0 18px;}
+.cta h3{margin:0 0 6px;font-size:21px;}
+.cta h3 .r{color:var(--red);}
+.cta p{margin:0 0 16px;font-size:14px;color:#cfcfcf;}
+.cta a{display:inline-flex;align-items:center;gap:9px;background:#229ED9;color:#fff;text-decoration:none;font-weight:800;padding:12px 24px;border-radius:30px;font-size:15px;}
+.foot{margin-top:22px;border-top:2px solid var(--line);padding-top:14px;text-align:center;color:var(--midgray);font-size:12.5px;}
+.foot b{color:var(--black);} .foot .r{color:var(--red);}
+
+@page{size:A4;margin:13mm 11mm;}
+@media print{
+  body{background:#fff;}
+  .page{max-width:none;margin:0;padding:0;}
+  .controls,.tg,#flash,#exam,.qz,.howto .note{display:none!important;}
+  #browse{display:block!important;}
+  .cover,.card,.cta{box-shadow:none;}
+  a{color:inherit;text-decoration:none;}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="cover">
+    <div class="brand">DEUTSCH<b>MATES</b></div>
+    <h1>150 Deutsche <span class="accent">Redewendungen</span></h1>
+    <div class="sub">German Idioms · English &amp; Persian · Funny Dialogues · Etymology · Quiz &amp; Flashcards</div>
+    <div class="sub fa fa">۱۵۰ اصطلاح آلمانی با معادل انگلیسی و فارسی، مکالمهٔ بامزه، ریشه‌شناسی، کوییز و فلش‌کارت</div>
+    <div class="stats">
+      <div class="stat s-red"><div class="num">150</div><div class="lbl">REDEWENDUNGEN</div></div>
+      <div class="stat s-gold"><div class="num">3</div><div class="lbl">SPRACHEN DE/EN/FA</div></div>
+      <div class="stat s-blue"><div class="num">A2–C1</div><div class="lbl">NIVEAU</div></div>
+    </div>
+  </div>
+
+  <a class="tg" href="https://t.me/DeutschMates" target="_blank" rel="noopener">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M9.04 15.47 8.7 20c.5 0 .72-.21.98-.47l2.36-2.25 4.9 3.58c.9.5 1.55.24 1.79-.83l3.24-15.2c.31-1.37-.5-1.9-1.37-1.58L1.34 9.43C.02 9.94.03 10.66 1.12 11l5.18 1.62 12-7.58c.57-.36 1.08-.16.66.2"/></svg>
+    <span class="h"><b>@DeutschMates</b> auf Telegram<span class="s">Mehr kostenlose Materialien, Tipps und Übungen · t.me/DeutschMates</span></span>
+  </a>
+
+  <div class="howto">
+    <h3>So benutzt du dieses Heft · How to use this</h3>
+    <p><b>Lernen:</b> read the idiom, guess the meaning from the literal translation, then check yourself. <b>Karteikarten:</b> flip-card mode that brings back the ones you miss. <b>Prüfung:</b> a real test with hidden answers and a score. Every idiom has a quick <b>Mini-Quiz</b> too.</p>
+    <p class="note">Hinweis zur Herkunft: Manche Erklärungen sind belegte Etymologien, andere bewusste „Eselsbrücken" (Merkbilder), um die Wendung leichter zu behalten — keine erfundenen historischen Fakten.</p>
+  </div>
+
+  <div class="controls">
+    <div class="modes">
+      <button id="m-browse" class="on" onclick="setMode('browse')">📖 Lernen</button>
+      <button id="m-cards" onclick="setMode('cards')">🃏 Karteikarten</button>
+      <button id="m-exam" onclick="setMode('exam')">📝 Prüfung</button>
+    </div>
+    <input id="search" class="search" type="text" placeholder="🔍 Suche: Redewendung, Bedeutung, Wort... (z. B. Hund, luck, دل)" oninput="onSearch(this.value)">
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div id="browse"></div>
+  <div id="flash"></div>
+  <div id="exam"></div>
+
+  <div class="cta">
+    <h3>Mehr von <span class="r">DeutschMates</span>?</h3>
+    <p>Neue Redewendungen, Grammatik-Hacks und Prüfungstipps — jede Woche, kostenlos.</p>
+    <a href="https://t.me/DeutschMates" target="_blank" rel="noopener">✈ Kanal beitreten: @DeutschMates</a>
+  </div>
+
+  <div class="foot">
+    <b>DEUTSCH<span class="r">MATES</span></b> &nbsp;·&nbsp; 150 Deutsche Redewendungen &nbsp;·&nbsp; Telegram: @DeutschMates
+  </div>
+</div>
+
+<script>
+/* ===== DATA ===== reg:f/n/u  lvl:A2/B1/B2/C1  theme key ===== */
+const DATA = [
+{n:1,theme:"essen",lvl:"B1",reg:"u",de:"Das ist mir Wurst",lit:"it is sausage to me",en:"I don't care / it's all the same to me",fa:"برام فرقی نمی‌کنه / برام مهم نیست",etym:"Germany has so many kinds of Wurst that 'which one?' stopped mattering — the ultimate shrug.",dia:[{s:"A:",t:"Pizza oder Pasta heute Abend?"},{s:"B:",t:"Das ist mir Wurst."},{s:"A:",t:"Und wenn ich gar nicht koche und wir hungern?"},{s:"B:",t:"...okay, DAS ist mir nicht Wurst."}],use:"Casual; total indifference. Avoid in formal settings."},
+{n:2,theme:"alltag",lvl:"B1",reg:"u",de:"Nur Bahnhof verstehen",lit:"to understand only 'train station'",en:"to not understand a thing / it's all Greek to me",fa:"اصلاً سر در نمی‌آورم / انگار چینی حرف می‌زنی",etym:"Said to come from worn-out WWI soldiers who only wanted to hear one word — 'Bahnhof', the station home — and tuned out the rest.",dia:[{s:"A:",t:"Du integrierst die Funktion, leitest sie ab und setzt die Grenzwerte ein."},{s:"B:",t:"Ich versteh nur Bahnhof."},{s:"A:",t:"Soll ich es nochmal langsam erklären?"},{s:"B:",t:"Lieber nochmal — diesmal auf Bahnhof-Niveau."}],use:"Colloquial; a topic completely over your head."},
+{n:3,theme:"koerper",lvl:"A2",reg:"n",de:"Jemandem die Daumen drücken",lit:"to press the thumbs for someone",en:"to keep one's fingers crossed for someone",fa:"برات دعا می‌کنم / آرزوی موفقیت دارم",etym:"An old Germanic gesture — the thumb 'held down' a good spirit to keep bad luck away.",dia:[{s:"A:",t:"Morgen hab ich mein Vorstellungsgespräch."},{s:"B:",t:"Viel Glück, ich drück dir die Daumen!"},{s:"A:",t:"Beide?"},{s:"B:",t:"Beide, und die Zehen gleich mit."}],use:"Neutral; wishing luck before an exam or interview."},
+{n:4,theme:"tiere",lvl:"B1",reg:"n",de:"Zwei Fliegen mit einer Klappe schlagen",lit:"to hit two flies with one swat",en:"to kill two birds with one stone",fa:"با یک تیر دو نشان زدن",etym:"One fly-swatter, two flies, perfect timing — efficiency made visual.",dia:[{s:"A:",t:"Ich bring den Müll raus und hol gleich Brötchen."},{s:"B:",t:"Zwei Fliegen mit einer Klappe!"},{s:"A:",t:"Genau. Die dritte Fliege wäre, wenn du mitkommst."},{s:"B:",t:"Schön versucht."}],use:"Neutral; an efficient two-in-one solution."},
+{n:5,theme:"koerper",lvl:"B1",reg:"n",de:"Ein Auge zudrücken",lit:"to press one eye shut",en:"to turn a blind eye / let something slide",fa:"چشم‌پوشی کردن / نادیده گرفتن",etym:"With one eye closed you simply see less 'wrong' — mercy in body language.",dia:[{s:"A:",t:"Ich war zehn Minuten zu spät."},{s:"B:",t:"Diesmal drück ich ein Auge zu."},{s:"A:",t:"Und nächstes Mal?"},{s:"B:",t:"Dann hab ich keine Augen mehr übrig."}],use:"Neutral; overlooking a small mistake on purpose."},
+{n:6,theme:"liebe",lvl:"B1",reg:"n",de:"Auf Wolke sieben schweben",lit:"to float on cloud seven",en:"to be on cloud nine / blissfully in love",fa:"روی ابرها راه رفتن / در پوست خود نگنجیدن",etym:"Seven was the 'highest, most perfect' sky in old folk belief — the top floor of happiness.",dia:[{s:"A:",t:"Seit dem ersten Date grinst du nur noch."},{s:"B:",t:"Ich schweb auf Wolke sieben."},{s:"A:",t:"Schön. Kannst du da oben trotzdem die Miete zahlen?"},{s:"B:",t:"Spielverderber."}],use:"Neutral; newly and happily in love."},
+{n:7,theme:"essen",lvl:"B1",reg:"u",de:"Jemandem auf den Keks gehen",lit:"to walk on someone's cookie",en:"to get on someone's nerves",fa:"روی اعصاب کسی رفتن / کلافه کردن",etym:"'Keks' here is jokey slang for the head/nerves — stepping on it is the last straw.",dia:[{s:"A:",t:"Kannst du bitte aufhören zu pfeifen?"},{s:"B:",t:"Wieso, das ist doch schön."},{s:"A:",t:"Du gehst mir langsam auf den Keks."},{s:"B:",t:"Dann pfeif ich eben leiser auf deinen Keks."}],use:"Colloquial; mild annoyance."},
+{n:8,theme:"alltag",lvl:"B2",reg:"n",de:"Die Kirche im Dorf lassen",lit:"to leave the church in the village",en:"to not overdo it / keep things in proportion",fa:"شلوغش نکن / غلو نکن",etym:"Old processions sometimes wanted to carry the (figurative) church out of the village — absurd overkill; so: leave it where it belongs.",dia:[{s:"A:",t:"Wir kaufen ein Schloss, sobald ich befördert werde!"},{s:"B:",t:"Lass mal die Kirche im Dorf."},{s:"A:",t:"Okay, dann eben nur ein kleines Schloss."},{s:"B:",t:"Genau das meine ich."}],use:"Neutral; telling someone to stay realistic."},
+{n:9,theme:"essen",lvl:"B1",reg:"u",de:"Tomaten auf den Augen haben",lit:"to have tomatoes on one's eyes",en:"to not see what's right in front of you",fa:"مگه جلوی چشمت رو نمی‌بینی؟",etym:"Red, round tomatoes over the eyes — you literally can't see what's in front of you.",dia:[{s:"A:",t:"Wo ist mein Schlüssel?"},{s:"B:",t:"Direkt vor dir auf dem Tisch."},{s:"A:",t:"Wo denn? Ich seh nichts!"},{s:"B:",t:"Du hast Tomaten auf den Augen — und zwar Bio."}],use:"Colloquial; teasing someone for missing the obvious."},
+{n:10,theme:"alltag",lvl:"B1",reg:"n",de:"Den Faden verlieren",lit:"to lose the thread",en:"to lose one's train of thought",fa:"رشتهٔ کلام را گم کردن",etym:"From the myth of Ariadne's thread through the labyrinth — drop it and you're lost.",dia:[{s:"A:",t:"...und deshalb wollte ich unbedingt... ähm..."},{s:"B:",t:"Ja?"},{s:"A:",t:"Worüber hab ich gerade geredet?"},{s:"B:",t:"Keine Ahnung, aber es klang wichtig."}],use:"Neutral; while speaking or presenting."},
+{n:11,theme:"tiere",lvl:"A2",reg:"u",de:"Schwein haben",lit:"to have pig",en:"to get lucky / have a stroke of luck",fa:"شانس آوردن",etym:"In medieval contests the loser got a piglet as a consolation prize — so even 'losing', you went home with a pig: lucky after all.",dia:[{s:"A:",t:"Der Bus war weg!"},{s:"B:",t:"Oje."},{s:"A:",t:"Aber der nächste kam zwei Minuten später."},{s:"B:",t:"Da hast du echt Schwein gehabt."}],use:"Colloquial; unexpected good luck."},
+{n:12,theme:"tiere",lvl:"B1",reg:"n",de:"Krokodilstränen weinen",lit:"to cry crocodile tears",en:"to shed crocodile tears / fake sadness",fa:"اشک تمساح ریختن",etym:"Old legend: crocodiles 'weep' while eating their prey — grief that's pure show.",dia:[{s:"A:",t:"Mein Kuchen ist weg! *schluchz*"},{s:"B:",t:"Du hast ihn doch selbst gegessen."},{s:"A:",t:"*weint weiter*"},{s:"B:",t:"Spar dir die Krokodilstränen."}],use:"Neutral; insincere, exaggerated grief."},
+{n:13,theme:"alltag",lvl:"A2",reg:"n",de:"Ein Kinderspiel sein",lit:"to be a child's game",en:"to be a piece of cake / very easy",fa:"مثل آب خوردن بودن / کاری نداره",etym:"So simple that even a child at play could manage it.",dia:[{s:"A:",t:"Schaffst du das Formular allein?"},{s:"B:",t:"Klar, das ist ein Kinderspiel."},{s:"A:",t:"Es ist auf Amtsdeutsch."},{s:"B:",t:"...okay, vielleicht ein schwieriges Kinderspiel."}],use:"Neutral; something very easy."},
+{n:14,theme:"koerper",lvl:"B2",reg:"n",de:"Haare auf den Zähnen haben",lit:"to have hair on one's teeth",en:"to be sharp-tongued and ready to fight back",fa:"زبان تند و تیز داشتن / حاضرجواب و سرسخت بودن",etym:"Old belief linked body hair with strength and aggression — even on the teeth meant: don't mess with them.",dia:[{s:"A:",t:"Diskutier nicht mit der Chefin."},{s:"B:",t:"Wieso nicht?"},{s:"A:",t:"Die hat Haare auf den Zähnen."},{s:"B:",t:"Dann nehm ich besser einen Rasierer mit."}],use:"Neutral; an assertive, no-nonsense person."},
+{n:15,theme:"essen",lvl:"B2",reg:"n",de:"Jemandem Honig um den Mund schmieren",lit:"to smear honey around someone's mouth",en:"to butter someone up / flatter",fa:"هندوانه زیر بغل کسی گذاشتن / چاپلوسی کردن",etym:"Sweet words like sweet honey, spread right where the person likes it.",dia:[{s:"A:",t:"Chef, Ihr Vortrag war einfach genial!"},{s:"B:",t:"Schmier mir nicht so viel Honig um den Mund."},{s:"A:",t:"Aber er war wirklich gut!"},{s:"B:",t:"Jetzt klebt's sogar an den Ohren."}],use:"Neutral; flattering someone to get something."},
+{n:16,theme:"alltag",lvl:"B1",reg:"u",de:"Blau machen",lit:"to make blue",en:"to skip work or school / play hooky",fa:"از زیر کار در رفتن / غیبت کردن",etym:"From the dyers' 'Blauer Montag' — cloth had to rest in the air (turning blue), so the workers rested too.",dia:[{s:"A:",t:"Die Sonne scheint — sollen wir blau machen?"},{s:"B:",t:"Ich hab eine Deadline."},{s:"A:",t:"Die Sonne hat aber keine Deadline."},{s:"B:",t:"Überzeugendes Argument, leider."}],use:"Colloquial; skipping duties."},
+{n:17,theme:"alltag",lvl:"B1",reg:"n",de:"In der Klemme stecken",lit:"to be stuck in a clamp",en:"to be in a tight spot / in a jam",fa:"در مخمصه گیر کردن / تو هچل افتادن",etym:"Picture a finger caught in a clamp — pressure, no easy way out.",dia:[{s:"A:",t:"Mein Auto ist kaputt und ich muss zum Flughafen."},{s:"B:",t:"Du steckst echt in der Klemme."},{s:"A:",t:"Hast du eine Idee?"},{s:"B:",t:"Ja — ich fahr dich, du zahlst den Kaffee."}],use:"Neutral; a difficult, pressing situation."},
+{n:18,theme:"tiere",lvl:"B1",reg:"n",de:"Ein Pechvogel sein",lit:"to be a bad-luck bird",en:"to be an unlucky person",fa:"بدشانس بودن / بخت‌برگشته",etym:"Birds caught in sticky 'Pech' (tar/pitch) couldn't fly away — trapped by bad luck.",dia:[{s:"A:",t:"Erst der Regen, dann der platte Reifen."},{s:"B:",t:"Und jetzt?"},{s:"A:",t:"Jetzt regnet es in den platten Reifen."},{s:"B:",t:"Du bist heute echt ein Pechvogel."}],use:"Neutral; someone with constant bad luck."},
+{n:19,theme:"geld",lvl:"B1",reg:"n",de:"Das Geld aus dem Fenster werfen",lit:"to throw the money out of the window",en:"to throw money down the drain / waste it",fa:"پول را دور ریختن / پول را آتش زدن",etym:"As literal as it sounds — money flying out the window, gone for nothing.",dia:[{s:"A:",t:"Schon wieder ein neues Handy?"},{s:"B:",t:"Das alte war schon ein Jahr alt!"},{s:"A:",t:"Du wirfst dein Geld aus dem Fenster."},{s:"B:",t:"Keine Sorge, ich wohne im Erdgeschoss."}],use:"Neutral; spending money pointlessly."},
+{n:20,theme:"geld",lvl:"B2",reg:"n",de:"Auf großem Fuß leben",lit:"to live on a big foot",en:"to live the high life / lavishly",fa:"زندگی اشرافی داشتن / ولخرجی و تجمل",etym:"Said to come from a medieval noble with huge feet who set a long-shoe fashion — the bigger the shoe, the grander the life.",dia:[{s:"A:",t:"Villa, Sportwagen, Designerklamotten..."},{s:"B:",t:"Er lebt eindeutig auf großem Fuß."},{s:"A:",t:"Womit verdient er das alles?"},{s:"B:",t:"Genau das fragt sich die Bank auch."}],use:"Neutral; living luxuriously, often beyond one's means."},
+{n:21,theme:"koerper",lvl:"B2",reg:"u",de:"Jemandem ein Loch in den Bauch fragen",lit:"to ask a hole into someone's belly",en:"to pester someone with endless questions",fa:"با سؤال‌های پی‌درپی کلافه کردن / امان کسی را بریدن",etym:"So many questions it feels like they're drilling a hole right through you.",dia:[{s:"A:",t:"Warum ist der Himmel blau? Und warum nicht grün? Wer hat das entschieden?"},{s:"B:",t:"Puh."},{s:"A:",t:"Und warum 'puh'?"},{s:"B:",t:"Du fragst mir ein Loch in den Bauch."}],use:"Colloquial; usually about a very curious child."},
+{n:22,theme:"liebe",lvl:"A2",reg:"n",de:"Schmetterlinge im Bauch haben",lit:"to have butterflies in the belly",en:"to have butterflies in one's stomach (in love)",fa:"دل‌توی‌دل‌نبودن از عشق / پروانه در دل داشتن",etym:"That fluttery, tickly nervousness of new love — like wings in your stomach.",dia:[{s:"A:",t:"Wenn ich sie sehe, werd ich ganz kribbelig."},{s:"B:",t:"Klingt nach Schmetterlingen im Bauch."},{s:"A:",t:"Oder ich hab einfach zu schnell gegessen."},{s:"B:",t:"Romantik pur."}],use:"Neutral; the fluttery feeling of new love."},
+{n:23,theme:"koerper",lvl:"B1",reg:"n",de:"Die Nase vorn haben",lit:"to have the nose ahead",en:"to be in the lead / one step ahead",fa:"جلو افتادن / یک قدم جلوتر بودن",etym:"From horse racing — the nose crosses the finish line first.",dia:[{s:"A:",t:"Wer gewinnt das Projekt?"},{s:"B:",t:"Unser Team hat klar die Nase vorn."},{s:"A:",t:"Und die Konkurrenz?"},{s:"B:",t:"Die hat noch nicht mal die Nase aus dem Bett."}],use:"Neutral; competition, work, sports."},
+{n:24,theme:"koerper",lvl:"B2",reg:"u",de:"Jemandem ein Ohr abkauen",lit:"to chew someone's ear off",en:"to talk someone's ear off",fa:"سر کسی را با حرف بردن / مخ کسی را خوردن",etym:"So much non-stop talking it feels like your ear is being nibbled away.",dia:[{s:"A:",t:"Sie redet seit einer Stunde ununterbrochen."},{s:"B:",t:"Worüber denn?"},{s:"A:",t:"Keine Ahnung, ich hör seit 45 Minuten nicht mehr zu."},{s:"B:",t:"Sie kaut dir echt ein Ohr ab."}],use:"Colloquial; someone who won't stop talking."},
+{n:25,theme:"koerper",lvl:"B1",reg:"u",de:"Zwei linke Hände haben",lit:"to have two left hands",en:"to be all thumbs / clumsy with one's hands",fa:"دست‌وپاچلفتی بودن",etym:"Two left hands = no skilled 'right' hand for the job.",dia:[{s:"A:",t:"Kannst du das Regal aufbauen?"},{s:"B:",t:"Lieber nicht, ich hab zwei linke Hände."},{s:"A:",t:"Dann halt nur die Schrauben."},{s:"B:",t:"Welche von den zwölf, die übrig sind?"}],use:"Colloquial; bad at practical, manual tasks."},
+{n:26,theme:"koerper",lvl:"B2",reg:"n",de:"Jemanden an der Nase herumführen",lit:"to lead someone around by the nose",en:"to lead someone on / deceive them",fa:"کسی را سر دواندن / گول زدن",etym:"From animals led by a nose-ring — wherever you pull, they follow.",dia:[{s:"A:",t:"Er verspricht mir den Job seit Monaten."},{s:"B:",t:"Der führt dich nur an der Nase herum."},{s:"A:",t:"Aber er klingt so überzeugend."},{s:"B:",t:"Klar — er hat ja Übung."}],use:"Neutral; stringing someone along."},
+{n:27,theme:"koerper",lvl:"B1",reg:"n",de:"Kalte Füße bekommen",lit:"to get cold feet",en:"to get cold feet / back out at the last minute",fa:"جا زدن / دودل شدن و عقب کشیدن",etym:"Said to come from gamblers who, claiming 'cold feet', left the table to escape a losing hand.",dia:[{s:"A:",t:"Unterschreibst du den Vertrag?"},{s:"B:",t:"Ich weiß nicht..."},{s:"A:",t:"Du kriegst doch nicht etwa kalte Füße?"},{s:"B:",t:"Nein, nur die Hände zittern ein bisschen."}],use:"Neutral; losing one's nerve before a big step."},
+{n:28,theme:"koerper",lvl:"B1",reg:"n",de:"Den Kopf verlieren",lit:"to lose one's head",en:"to lose one's head / panic",fa:"دست‌وپای خود را گم کردن / هول شدن",etym:"In total panic you act 'headless' — without thinking.",dia:[{s:"A:",t:"Es brennt! Was tun?!"},{s:"B:",t:"Ruhig, nicht den Kopf verlieren."},{s:"A:",t:"Wo ist der Feuerlöscher?!"},{s:"B:",t:"In deiner Hand."}],use:"Neutral; panicking in a crisis."},
+{n:29,theme:"liebe",lvl:"B2",reg:"n",de:"Ein Auge auf jemanden werfen",lit:"to throw an eye on someone",en:"to take a fancy to someone",fa:"چشمش کسی را گرفتن / به کسی نظر داشتن",etym:"Your gaze keeps 'landing' on the person you fancy.",dia:[{s:"A:",t:"Du guckst die ganze Zeit rüber."},{s:"B:",t:"Ich hab vielleicht ein Auge auf sie geworfen."},{s:"A:",t:"Dann wirf das andere hinterher und sag Hallo."},{s:"B:",t:"So weit war mein Plan noch nicht."}],use:"Neutral; romantic interest."},
+{n:30,theme:"geld",lvl:"B2",reg:"n",de:"Den Gürtel enger schnallen",lit:"to buckle the belt tighter",en:"to tighten one's belt / cut back",fa:"کمربندها را سفت کردن / سفت گرفتن خرج",etym:"Less food, thinner waist, tighter belt — visible thrift.",dia:[{s:"A:",t:"Die Preise steigen überall."},{s:"B:",t:"Dann müssen wir den Gürtel enger schnallen."},{s:"A:",t:"Bei mir geht der schon aufs letzte Loch."},{s:"B:",t:"Dann kaufen wir eben einen längeren Gürtel."}],use:"Neutral; spending less in hard times."},
+{n:31,theme:"alltag",lvl:"B2",reg:"u",de:"Ins Fettnäpfchen treten",lit:"to step into the little grease bowl",en:"to put one's foot in it / commit a faux pas",fa:"گاف دادن / سوتی دادن",etym:"Old farmhouses kept a grease pot by the door; step in it and you tracked embarrassing prints everywhere.",dia:[{s:"A:",t:"Ich hab sie gefragt, wann das Baby kommt."},{s:"B:",t:"Und?"},{s:"A:",t:"Sie war gar nicht schwanger."},{s:"B:",t:"Glückwunsch, voll ins Fettnäpfchen getreten."}],use:"Colloquial; an embarrassing social blunder."},
+{n:32,theme:"alltag",lvl:"B2",reg:"n",de:"Auf dem Holzweg sein",lit:"to be on the wood path",en:"to be barking up the wrong tree / mistaken",fa:"سخت در اشتباه بودن / بیراهه رفتن",etym:"'Holzwege' in the forest only lead to where wood was cut — they end nowhere.",dia:[{s:"A:",t:"Ich bin sicher, er hat das Geld genommen."},{s:"B:",t:"Da bist du auf dem Holzweg."},{s:"A:",t:"Wieso?"},{s:"B:",t:"Ich war dabei — ich hab's verloren."}],use:"Neutral; holding a wrong assumption."},
+{n:33,theme:"tiere",lvl:"B2",reg:"n",de:"Da liegt der Hund begraben",lit:"that's where the dog is buried",en:"that's the crux of it / the real reason",fa:"اصل قضیه همین‌جاست / ریشهٔ مشکل اینجاست",etym:"'Hund' here likely meant 'treasure/loot' in older usage — 'that's where the real thing lies hidden.'",dia:[{s:"A:",t:"Warum klappt das Projekt nicht?"},{s:"B:",t:"Es gibt kein Budget."},{s:"A:",t:"Ah — da liegt der Hund begraben."},{s:"B:",t:"Und keiner will ihn ausgraben."}],use:"Neutral; pinpointing the core of a problem."},
+{n:34,theme:"alltag",lvl:"B2",reg:"n",de:"Den Nagel auf den Kopf treffen",lit:"to hit the nail on the head",en:"to hit the nail on the head / be exactly right",fa:"درست به هدف زدن / تو خال زدن",etym:"A hammer that strikes the nail squarely on the head — perfect precision.",dia:[{s:"A:",t:"Das Problem ist die Kommunikation, oder?"},{s:"B:",t:"Du triffst den Nagel auf den Kopf."},{s:"A:",t:"Sollen wir mehr Meetings machen?"},{s:"B:",t:"Und schon daneben."}],use:"Neutral; saying something precisely right."},
+{n:35,theme:"alltag",lvl:"B2",reg:"n",de:"Den Teufel an die Wand malen",lit:"to paint the devil on the wall",en:"to imagine the worst / invite disaster by dwelling on it",fa:"فال بد زدن / شگون بد گرفتن",etym:"Old superstition: name or depict the devil and you might summon him — so don't.",dia:[{s:"A:",t:"Und wenn der Flug abstürzt?"},{s:"B:",t:"Mal nicht den Teufel an die Wand!"},{s:"A:",t:"Ich sag ja nur."},{s:"B:",t:"Sag lieber gar nichts bis zur Landung."}],use:"Neutral; predicting disaster needlessly."},
+{n:36,theme:"essen",lvl:"B2",reg:"n",de:"Um den heißen Brei herumreden",lit:"to talk around the hot porridge",en:"to beat around the bush",fa:"طفره رفتن / حاشیه رفتن",etym:"A child circles the steaming porridge, afraid to dig in — circling the point instead of facing it.",dia:[{s:"A:",t:"Also, es ist so... naja... wie soll ich sagen..."},{s:"B:",t:"Red nicht um den heißen Brei herum."},{s:"A:",t:"Gut. Ich hab dein Auto zerkratzt."},{s:"B:",t:"...red ruhig wieder um den Brei."}],use:"Neutral; avoiding the main point."},
+{n:37,theme:"liebe",lvl:"B2",reg:"n",de:"Jemanden auf Händen tragen",lit:"to carry someone on hands",en:"to treat someone like royalty / cherish them",fa:"کسی را روی سر گذاشتن / مثل گل نگه داشتن",etym:"Lifting someone so their feet never touch the hard ground — pure devotion.",dia:[{s:"A:",t:"Ihr Mann kocht, putzt und bringt Blumen."},{s:"B:",t:"Er trägt sie wirklich auf Händen."},{s:"A:",t:"Meiner trägt auch etwas — den Müll."},{s:"B:",t:"Auch eine Form von Liebe."}],use:"Neutral; doting on a loved one."},
+{n:38,theme:"tiere",lvl:"B2",reg:"n",de:"Aus einer Mücke einen Elefanten machen",lit:"to make an elephant out of a gnat",en:"to make a mountain out of a molehill",fa:"از کاه کوه ساختن",etym:"The tiniest insect blown up to the biggest animal — pure exaggeration.",dia:[{s:"A:",t:"Ich hab eine Drei geschrieben — mein Leben ist ruiniert!"},{s:"B:",t:"Mach aus einer Mücke keinen Elefanten."},{s:"A:",t:"Aber es ist eine RIESEN-Drei!"},{s:"B:",t:"Sehe ich, der Elefant wächst schon."}],use:"Neutral; blowing a small problem out of proportion."},
+{n:39,theme:"essen",lvl:"C1",reg:"n",de:"Wasser in den Wein gießen",lit:"to pour water into the wine",en:"to dampen the mood / be a killjoy",fa:"آب پاکی روی دست ریختن / ذوق کسی را کور کردن",etym:"Diluting good wine with water — weakening the joy.",dia:[{s:"A:",t:"Wir feiern schon den Sieg!"},{s:"B:",t:"Ich will ja kein Wasser in den Wein gießen..."},{s:"A:",t:"Dann tu's nicht."},{s:"B:",t:"...aber das Spiel läuft noch 20 Minuten."}],use:"Neutral; realism that spoils enthusiasm."},
+{n:40,theme:"alltag",lvl:"B2",reg:"n",de:"Öl ins Feuer gießen",lit:"to pour oil into the fire",en:"to add fuel to the fire",fa:"آتش‌بیار معرکه شدن / به آتش دامن زدن",etym:"Oil makes flames leap higher — making a conflict bigger.",dia:[{s:"A:",t:"Ich hab ihr gesagt, sie sei auch schuld."},{s:"B:",t:"Super, damit hast du nur Öl ins Feuer gegossen."},{s:"A:",t:"Soll ich mich entschuldigen?"},{s:"B:",t:"Oder bring gleich den ganzen Kanister."}],use:"Neutral; making a conflict worse."},
+{n:41,theme:"alltag",lvl:"B2",reg:"n",de:"Mit dem Feuer spielen",lit:"to play with fire",en:"to play with fire / take dangerous risks",fa:"با آتش بازی کردن / دم شیر رفتن",etym:"Children near flames — thrilling, until it burns.",dia:[{s:"A:",t:"Ich investier mein ganzes Geld in eine Kryptowährung."},{s:"B:",t:"Pass auf, du spielst mit dem Feuer."},{s:"A:",t:"Aber das Risiko ist der Reiz!"},{s:"B:",t:"Sag das deinem Konto nach dem Crash."}],use:"Neutral; risky behavior."},
+{n:42,theme:"alltag",lvl:"C1",reg:"n",de:"Die Flinte ins Korn werfen",lit:"to throw the rifle into the grain",en:"to throw in the towel / give up",fa:"سلاح را زمین گذاشتن / تسلیم شدن",etym:"A fleeing soldier tosses his rifle into the field and runs — surrender.",dia:[{s:"A:",t:"Ich schaff die Prüfung nie."},{s:"B:",t:"Jetzt wirf nicht gleich die Flinte ins Korn!"},{s:"A:",t:"Aber das Korn sieht so gemütlich aus."},{s:"B:",t:"Heb die Flinte auf, wir lernen weiter."}],use:"Neutral; giving up too early."},
+{n:43,theme:"essen",lvl:"B2",reg:"n",de:"Eine harte Nuss zu knacken",lit:"a hard nut to crack",en:"a tough nut to crack / a hard problem",fa:"گردوی سفت / مسئلهٔ بغرنج",etym:"Some nuts just won't open without real effort — like a stubborn problem.",dia:[{s:"A:",t:"Wie löst man diese Gleichung?"},{s:"B:",t:"Puh, das ist eine harte Nuss."},{s:"A:",t:"Hast du einen Nussknacker für Mathe?"},{s:"B:",t:"Ja — er heißt 'die ganze Nacht durchrechnen'."}],use:"Neutral; a difficult problem or person."},
+{n:44,theme:"koerper",lvl:"B1",reg:"n",de:"Unter vier Augen",lit:"under four eyes",en:"in private / just between us",fa:"خصوصی / در خلوت، بین خودمان",etym:"Only two people = four eyes = no extra witnesses.",dia:[{s:"A:",t:"Können wir kurz reden?"},{s:"B:",t:"Klar, aber bitte unter vier Augen."},{s:"A:",t:"Sicher. *flüstert vor 30 Leuten*"},{s:"B:",t:"Das waren jetzt 60 Augen."}],use:"Neutral; a private one-on-one conversation."},
+{n:45,theme:"alltag",lvl:"B2",reg:"n",de:"In Teufels Küche kommen",lit:"to come into the devil's kitchen",en:"to get into hot water / serious trouble",fa:"بدجور تو دردسر افتادن / تو هچل بدی افتادن",etym:"The devil's kitchen = hell's hottest corner; nowhere worse to land.",dia:[{s:"A:",t:"Wenn der Chef das merkt..."},{s:"B:",t:"Dann kommen wir in Teufels Küche."},{s:"A:",t:"Vielleicht merkt er's ja nicht."},{s:"B:",t:"Er steht hinter dir."}],use:"Neutral; landing in big trouble."},
+{n:46,theme:"essen",lvl:"B2",reg:"u",de:"Butter bei die Fische",lit:"butter with the fish (North German)",en:"get to the point / out with it",fa:"بریم سر اصل مطلب / حرف حساب را بزن",etym:"A North-German dish isn't finished until the butter's added — so: make it real, get to it.",dia:[{s:"A:",t:"Also, im Großen und Ganzen, sozusagen..."},{s:"B:",t:"Jetzt mal Butter bei die Fische — was kostet es?"},{s:"A:",t:"...300 Euro."},{s:"B:",t:"War doch gar nicht so schwer."}],use:"Colloquial (Northern Germany); demanding the essentials."},
+{n:47,theme:"alltag",lvl:"C1",reg:"n",de:"Ein Buch mit sieben Siegeln sein",lit:"a book with seven seals",en:"a closed book / a total mystery",fa:"معمای سربه‌مهر / برایم معمای حل‌نشده است",etym:"From the Book of Revelation — a scroll sealed seven times that no one could open.",dia:[{s:"A:",t:"Verstehst du, wie die Steuererklärung funktioniert?"},{s:"B:",t:"Nein, das ist für mich ein Buch mit sieben Siegeln."},{s:"A:",t:"Und das achte Siegel?"},{s:"B:",t:"Das ist der Termin beim Finanzamt."}],use:"Neutral; something incomprehensible to you."},
+{n:48,theme:"koerper",lvl:"B2",reg:"u",de:"Auf der faulen Haut liegen",lit:"to lie on the lazy skin",en:"to laze around / do nothing",fa:"لم دادن و کاری نکردن / دست روی دست گذاشتن",etym:"'Faule Haut' jokingly = the lazy person's own hide they're resting on.",dia:[{s:"A:",t:"Was hast du am Wochenende gemacht?"},{s:"B:",t:"Auf der faulen Haut gelegen."},{s:"A:",t:"Den ganzen Tag?"},{s:"B:",t:"Nein — abends hab ich mich umgedreht."}],use:"Colloquial; being idle."},
+{n:49,theme:"alltag",lvl:"B2",reg:"n",de:"Ins Schwarze treffen",lit:"to hit the black (of a target)",en:"to hit the bullseye / be spot on",fa:"به هدف زدن / تو خال زدن",etym:"The black centre of an old target — a perfect shot.",dia:[{s:"A:",t:"Ich hab ihr Bücher geschenkt."},{s:"B:",t:"Volltreffer — damit hast du ins Schwarze getroffen."},{s:"A:",t:"Sie liest doch so gern."},{s:"B:",t:"Genau, im Gegensatz zu deiner letzten Krawatte."}],use:"Neutral; getting something exactly right."},
+{n:50,theme:"tiere",lvl:"B2",reg:"n",de:"Die Katze aus dem Sack lassen",lit:"to let the cat out of the sack",en:"to let the cat out of the bag / reveal the secret",fa:"راز را فاش کردن / از پرده بیرون انداختن",etym:"At old markets a piglet in a sack was sometimes swapped for a cat — open the sack and the trick (or secret) is out.",dia:[{s:"A:",t:"Nun sag schon, wohin fahren wir?"},{s:"B:",t:"Na gut, ich lass die Katze aus dem Sack: nach Rom!"},{s:"A:",t:"Endlich!"},{s:"B:",t:"Die Katze war drei Wochen still — Respekt."}],use:"Neutral; revealing a secret."},
+{n:51,theme:"koerper",lvl:"B1",reg:"n",de:"Um ein Haar",lit:"by a hair",en:"by a hair's breadth / very nearly",fa:"مو نمی‌زد / یک مو مانده بود",etym:"A hair is about the thinnest margin there is.",dia:[{s:"A:",t:"Das Auto hat fast den Hund erwischt!"},{s:"B:",t:"Um ein Haar wäre es schlimm ausgegangen."},{s:"A:",t:"Der Hund hat nicht mal aufgeschaut."},{s:"B:",t:"Coolster Hund der Stadt."}],use:"Neutral; a near miss."},
+{n:52,theme:"alltag",lvl:"B2",reg:"n",de:"Jemanden im Regen stehen lassen",lit:"to leave someone standing in the rain",en:"to leave someone high and dry",fa:"کسی را وسط راه ول کردن / تنها گذاشتن",etym:"Walking off with the only umbrella — abandoning someone when they need you.",dia:[{s:"A:",t:"Mein Partner ist mitten im Projekt abgesprungen."},{s:"B:",t:"So lässt man niemanden im Regen stehen."},{s:"A:",t:"Und jetzt regnet es wirklich."},{s:"B:",t:"Komm rein, ich hab Schirm und Kaffee."}],use:"Neutral; abandoning someone in need."},
+{n:53,theme:"alltag",lvl:"B2",reg:"u",de:"Den Ball flach halten",lit:"to keep the ball low (football)",en:"to keep a low profile / not overdo it",fa:"جوگیر نشدن / آرام و محتاط ماندن",etym:"In football a low pass is safe and controlled — no risky high balls.",dia:[{s:"A:",t:"Sollen wir den Erfolg groß feiern?"},{s:"B:",t:"Lass uns den Ball flach halten, bis alles unterschrieben ist."},{s:"A:",t:"Nur ein kleines Feuerwerk?"},{s:"B:",t:"Das ist nicht 'flach', das ist 'in der Luft'."}],use:"Colloquial; staying modest and cautious."},
+{n:54,theme:"alltag",lvl:"B2",reg:"u",de:"Auf dem Teppich bleiben",lit:"to stay on the carpet",en:"to keep one's feet on the ground / stay realistic",fa:"پا روی زمین ماندن / واقع‌بین بودن",etym:"Feet on the carpet = on solid ground, not floating off in fantasy.",dia:[{s:"A:",t:"Mit dieser Idee werde ich Millionär!"},{s:"B:",t:"Bleib mal auf dem Teppich."},{s:"A:",t:"Der Teppich ist mir zu eng für meine Träume."},{s:"B:",t:"Dann träum sitzend."}],use:"Colloquial; telling someone to stay grounded."},
+{n:55,theme:"essen",lvl:"B2",reg:"u",de:"Eine Extrawurst verlangen",lit:"to demand an extra sausage",en:"to want special treatment",fa:"توقع رفتار ویژه داشتن / ساز خود را زدن",etym:"The one guest who always wants their own special sausage, cooked just so.",dia:[{s:"A:",t:"Ich esse das nur ohne Zwiebeln, extra für mich gekocht."},{s:"B:",t:"Musst du immer eine Extrawurst verlangen?"},{s:"A:",t:"Ich bin halt besonders."},{s:"B:",t:"Besonders anstrengend, ja."}],use:"Colloquial; wanting an exception just for oneself."},
+{n:56,theme:"liebe",lvl:"B2",reg:"n",de:"Jemandem den Kopf verdrehen",lit:"to twist someone's head",en:"to turn someone's head / make them fall for you",fa:"دل کسی را بردن / عقل از سر کسی بردن",etym:"So smitten your head keeps turning to follow them — and your common sense turns off.",dia:[{s:"A:",t:"Seit er sie kennt, denkt er an nichts anderes."},{s:"B:",t:"Sie hat ihm völlig den Kopf verdreht."},{s:"A:",t:"Er hat heute zwei verschiedene Schuhe an."},{s:"B:",t:"Diagnose bestätigt."}],use:"Neutral; making someone infatuated."},
+{n:57,theme:"tiere",lvl:"B1",reg:"n",de:"Den Kopf in den Sand stecken",lit:"to stick one's head in the sand",en:"to bury one's head in the sand",fa:"سر را زیر برف کردن / مثل کبک سر زیر برف",etym:"From the (mythical) ostrich that supposedly hides its head to make danger 'disappear'.",dia:[{s:"A:",t:"Ich öffne die Rechnungen einfach nicht."},{s:"B:",t:"Den Kopf in den Sand stecken hilft nicht."},{s:"A:",t:"Bisher schon — ich sehe keine Rechnungen."},{s:"B:",t:"Sie sehen dich aber."}],use:"Neutral; ignoring a problem."},
+{n:58,theme:"tiere",lvl:"B1",reg:"n",de:"Sich wie ein Fisch im Wasser fühlen",lit:"to feel like a fish in water",en:"to feel right at home / in one's element",fa:"مثل ماهی در آب بودن / سر کیف بودن",etym:"A fish in water = exactly where it belongs, effortless.",dia:[{s:"A:",t:"Auf der Bühne wirkst du so locker."},{s:"B:",t:"Da fühl ich mich wie ein Fisch im Wasser."},{s:"A:",t:"Und beim Smalltalk auf Partys?"},{s:"B:",t:"Da bin ich der Fisch auf dem Trockenen."}],use:"Neutral; being completely comfortable."},
+{n:59,theme:"alltag",lvl:"C1",reg:"n",de:"Alle Hebel in Bewegung setzen",lit:"to set all levers in motion",en:"to pull out all the stops / move heaven and earth",fa:"از هر دری وارد شدن / تمام تلاش را به کار بستن",etym:"Pulling every lever of a big machine at once — maximum effort.",dia:[{s:"A:",t:"Wie hast du den Termin so schnell bekommen?"},{s:"B:",t:"Ich hab alle Hebel in Bewegung gesetzt."},{s:"A:",t:"Welche Hebel?"},{s:"B:",t:"Hauptsächlich meine Mutter, die kennt jeden."}],use:"Neutral; making every possible effort."},
+{n:60,theme:"koerper",lvl:"B2",reg:"n",de:"Ein Dorn im Auge sein",lit:"to be a thorn in the eye",en:"to be a thorn in one's side / an eyesore",fa:"خار چشم بودن",etym:"A thorn in the eye — constant, unbearable irritation you can't ignore.",dia:[{s:"A:",t:"Der Chef hasst das alte Logo."},{s:"B:",t:"Ja, es ist ihm ein Dorn im Auge."},{s:"A:",t:"Sollen wir es ändern?"},{s:"B:",t:"Zu spät, er hat es schon 'aus Versehen' gelöscht."}],use:"Neutral; something you can't stand."},
+{n:61,theme:"alltag",lvl:"C1",reg:"n",de:"Auf Messers Schneide stehen",lit:"to stand on the knife's edge",en:"to hang in the balance",fa:"بر لبهٔ تیغ بودن / بند به مو بودن",etym:"Balanced on a blade — the smallest push decides which way it falls.",dia:[{s:"A:",t:"Schaffen wir die Deadline?"},{s:"B:",t:"Schwer zu sagen — es steht auf Messers Schneide."},{s:"A:",t:"Was hilft jetzt?"},{s:"B:",t:"Beten. Und Kaffee. In der Reihenfolge."}],use:"Neutral; an uncertain, critical outcome."},
+{n:62,theme:"alltag",lvl:"B2",reg:"u",de:"Die Decke fällt mir auf den Kopf",lit:"the ceiling is falling on my head",en:"to get cabin fever / feel cooped up",fa:"دیوارها دارند روی سرم خراب می‌شوند / از خانه‌نشینی کلافه شدن",etym:"Stuck inside too long, the room seems to shrink around you.",dia:[{s:"A:",t:"Lass uns rausgehen, mir fällt die Decke auf den Kopf."},{s:"B:",t:"Es regnet aber."},{s:"A:",t:"Lieber nass als verrückt."},{s:"B:",t:"Fairer Punkt, ich hol die Jacken."}],use:"Colloquial; feeling trapped indoors."},
+{n:63,theme:"essen",lvl:"C1",reg:"u",de:"Den Löffel abgeben",lit:"to hand over the spoon",en:"to kick the bucket / to die",fa:"غزل خداحافظی را خواندن / فوت کردن (عامیانه)",etym:"In old times each person had their own eating spoon; handing it over for good meant your meals — and life — were done.",dia:[{s:"A:",t:"Der alte Fernseher tut's noch."},{s:"B:",t:"Der gibt aber bald den Löffel ab."},{s:"A:",t:"Quatsch, der hält ewig."},{s:"B:",t:"Er flackert beim Wort 'ewig'."}],use:"Colloquial, dark humor; to die (also jokingly for objects)."},
+{n:64,theme:"alltag",lvl:"C1",reg:"n",de:"Über den eigenen Schatten springen",lit:"to jump over one's own shadow",en:"to overcome oneself / step out of one's comfort zone",fa:"بر خود غلبه کردن / از پوستهٔ خود بیرون آمدن",etym:"Your shadow always follows you — beating it means beating your own nature.",dia:[{s:"A:",t:"Ich hab mich endlich bei ihr entschuldigt."},{s:"B:",t:"Stark — da bist du über deinen eigenen Schatten gesprungen."},{s:"A:",t:"Es war nur ein kleiner Sprung."},{s:"B:",t:"Für deinen Stolz war's ein Weitsprung."}],use:"Neutral; doing something against your nature."},
+{n:65,theme:"tiere",lvl:"C1",reg:"n",de:"Mit den Wölfen heulen",lit:"to howl with the wolves",en:"to go along with the crowd",fa:"همرنگ جماعت شدن / با گرگ‌ها زوزه کشیدن",etym:"To survive among wolves, you howl like them — you conform.",dia:[{s:"A:",t:"Alle im Büro lästern über ihn."},{s:"B:",t:"Ich will nicht mit den Wölfen heulen."},{s:"A:",t:"Aber alle machen mit."},{s:"B:",t:"Eben deshalb heul ich lieber allein zu Hause."}],use:"Neutral, often disapproving; conforming to the group."},
+{n:66,theme:"alltag",lvl:"B2",reg:"n",de:"Jemandem Steine in den Weg legen",lit:"to lay stones in someone's path",en:"to put obstacles in someone's way",fa:"سنگ جلوی پای کسی انداختن / کارشکنی کردن",etym:"Literally blocking the road with stones so the other can't pass.",dia:[{s:"A:",t:"Die Behörde verzögert alles absichtlich."},{s:"B:",t:"Die legen dir echt Steine in den Weg."},{s:"A:",t:"Inzwischen ist es eine ganze Mauer."},{s:"B:",t:"Dann klettern wir eben."}],use:"Neutral; deliberately obstructing someone."},
+{n:67,theme:"alltag",lvl:"C1",reg:"n",de:"Den Ast absägen, auf dem man sitzt",lit:"to saw off the branch you sit on",en:"to cut off the branch you're sitting on / self-sabotage",fa:"تیشه به ریشهٔ خود زدن",etym:"Saw through your own branch and you fall with it — harming yourself.",dia:[{s:"A:",t:"Er beleidigt ständig seine besten Kunden."},{s:"B:",t:"Damit sägt er den Ast ab, auf dem er sitzt."},{s:"A:",t:"Vielleicht merkt er's noch."},{s:"B:",t:"Spätestens beim Aufprall."}],use:"Neutral; harming your own interests."},
+{n:68,theme:"alltag",lvl:"B2",reg:"n",de:"Aus dem Rahmen fallen",lit:"to fall out of the frame",en:"to stand out / be out of the ordinary",fa:"از قاعده خارج بودن / متفاوت بودن",etym:"A picture that doesn't fit its frame — it sticks out, for better or worse.",dia:[{s:"A:",t:"Ihr Stil ist völlig anders als der Rest."},{s:"B:",t:"Ja, sie fällt angenehm aus dem Rahmen."},{s:"A:",t:"Und der neue Praktikant?"},{s:"B:",t:"Der fällt eher unangenehm aus dem Rahmen."}],use:"Neutral; being unusual, for better or worse."},
+{n:69,theme:"alltag",lvl:"B2",reg:"u",de:"Jemanden auf die Palme bringen",lit:"to bring someone up the palm tree",en:"to drive someone up the wall / make them furious",fa:"کسی را از کوره در بردن / کفری کردن",etym:"Picture someone so angry they climb a palm tree in a rage.",dia:[{s:"A:",t:"Hör auf, meine Pommes zu klauen!"},{s:"B:",t:"Es war nur eine."},{s:"A:",t:"Du bringst mich langsam auf die Palme."},{s:"B:",t:"Von da oben hast du bestimmt einen schönen Blick."}],use:"Colloquial; making someone very angry."},
+{n:70,theme:"erfolg",lvl:"C1",reg:"n",de:"Sich auf den Lorbeeren ausruhen",lit:"to rest on one's laurels",en:"to rest on one's laurels",fa:"به افتخارات گذشته دل خوش کردن / روی دستاوردها لم دادن",etym:"From the laurel wreath of ancient victors — sit on past glory and you stop winning new ones.",dia:[{s:"A:",t:"Du hast den Preis gewonnen — jetzt entspannen?"},{s:"B:",t:"Nein, ich will mich nicht auf den Lorbeeren ausruhen."},{s:"A:",t:"Ein bisschen ausruhen ist erlaubt."},{s:"B:",t:"Erst nach dem nächsten Preis."}],use:"Neutral; coasting on past success."},
+{n:71,theme:"koerper",lvl:"B1",reg:"u",de:"Ein langes Gesicht machen",lit:"to make a long face",en:"to pull a long face / look disappointed",fa:"لب و لوچه آویزان کردن / پکر شدن",etym:"Disappointment literally drops the jaw — the face 'gets longer'.",dia:[{s:"A:",t:"Das Konzert ist abgesagt."},{s:"B:",t:"*langes Gesicht*"},{s:"A:",t:"Jetzt mach kein langes Gesicht."},{s:"B:",t:"Zu spät, es reicht schon bis zum Boden."}],use:"Colloquial; visible disappointment."},
+{n:72,theme:"alltag",lvl:"C1",reg:"n",de:"Jemandem den Wind aus den Segeln nehmen",lit:"to take the wind out of someone's sails",en:"to take the wind out of someone's sails",fa:"باد را از بادبان کسی گرفتن / خلع سلاح کردن",etym:"An old naval trick: sail to windward of an enemy ship and steal its wind, leaving it motionless.",dia:[{s:"A:",t:"Ich hatte ein Riesenargument vorbereitet."},{s:"B:",t:"Und es lief gut?"},{s:"A:",t:"Sie hat mir direkt den Wind aus den Segeln genommen — sie hatte recht."},{s:"B:",t:"Das schlimmste Gegenargument überhaupt."}],use:"Neutral; undercutting someone's momentum."},
+{n:73,theme:"alltag",lvl:"B2",reg:"n",de:"Den Spieß umdrehen",lit:"to turn the spear around",en:"to turn the tables",fa:"ورق را برگرداندن / آچمز کردن",etym:"Grab the attacker's own spear and point it back at them.",dia:[{s:"A:",t:"Erst hat er mich für alles kritisiert."},{s:"B:",t:"Und dann?"},{s:"A:",t:"Dann hab ich den Spieß umgedreht und seine Fehler aufgezählt."},{s:"B:",t:"Wie viele Stunden hat das gedauert?"}],use:"Neutral; reversing a situation in your favor."},
+{n:74,theme:"koerper",lvl:"B2",reg:"u",de:"Den Mund zu voll nehmen",lit:"to take the mouth too full",en:"to bite off more than one can chew / boast",fa:"دهان‌گشادی کردن / لاف زدن",etym:"Promising more than fits — like stuffing too much into your mouth at once.",dia:[{s:"A:",t:"Ich erledige das bis morgen früh, kein Problem!"},{s:"B:",t:"Nimm den Mund nicht zu voll."},{s:"A:",t:"Ich schaff das mit links!"},{s:"B:",t:"Sagtest du letzte Woche auch — über die Wäsche."}],use:"Colloquial; promising or boasting too much."},
+{n:75,theme:"koerper",lvl:"B2",reg:"n",de:"Ein Stein fällt mir vom Herzen",lit:"a stone falls from my heart",en:"a weight off one's shoulders / a huge relief",fa:"بار از دوش برداشته شدن / خیال آسوده شدن",etym:"Worry sits on the heart like a heavy stone; relief lets it drop.",dia:[{s:"A:",t:"Die Untersuchung war völlig in Ordnung."},{s:"B:",t:"Gott sei Dank — mir fällt ein Stein vom Herzen."},{s:"A:",t:"Mir auch."},{s:"B:",t:"Bei dir war's eher ein Felsbrocken."}],use:"Neutral; great relief after worry."},
+{n:76,theme:"alltag",lvl:"C1",reg:"n",de:"Im Trüben fischen",lit:"to fish in murky water",en:"to grope in the dark / fish in troubled waters",fa:"در آب گل‌آلود ماهی گرفتن",etym:"In cloudy water you can't see what you catch — acting without clear info, or exploiting the chaos.",dia:[{s:"A:",t:"Hast du Beweise gegen ihn?"},{s:"B:",t:"Nein, die Polizei fischt noch im Trüben."},{s:"A:",t:"Und du?"},{s:"B:",t:"Ich fische lieber, wo das Wasser klar ist."}],use:"Neutral; acting without clear information."},
+{n:77,theme:"alltag",lvl:"B2",reg:"u",de:"Auf der Leitung stehen",lit:"to stand on the (phone) line",en:"to be slow on the uptake / not get it",fa:"دیر گرفتن مطلب / دوزاری دیر افتادن",etym:"Like standing on the phone cable so the 'signal' — your understanding — can't get through.",dia:[{s:"A:",t:"Verstehst du den Witz?"},{s:"B:",t:"Moment... ich steh grad auf der Leitung."},{s:"A:",t:"Soll ich ihn erklären?"},{s:"B:",t:"Achso! Jetzt ja. Nein, doch nicht."}],use:"Colloquial; momentarily failing to understand."},
+{n:78,theme:"alltag",lvl:"B2",reg:"n",de:"Die Karten auf den Tisch legen",lit:"to lay the cards on the table",en:"to lay one's cards on the table / be open",fa:"رو بازی کردن / دست خود را رو کردن",etym:"In cards, showing your hand means no more bluffing — full honesty.",dia:[{s:"A:",t:"Sag mir ehrlich, was du willst."},{s:"B:",t:"Gut, ich leg die Karten auf den Tisch."},{s:"A:",t:"Endlich."},{s:"B:",t:"Karte eins: Ich hab dein Ladekabel verloren."}],use:"Neutral; being fully honest about intentions."},
+{n:79,theme:"alltag",lvl:"B2",reg:"u",de:"Nicht alle Tassen im Schrank haben",lit:"to not have all cups in the cupboard",en:"to have a screw loose / be crazy",fa:"یک تخته‌اش کم است / عقلش پاره‌سنگ برمی‌دارد",etym:"A cupboard missing some cups = a mind missing a few pieces.",dia:[{s:"A:",t:"Er schwimmt im Januar im See."},{s:"B:",t:"Der hat doch nicht alle Tassen im Schrank!"},{s:"A:",t:"Er sagt, das stärkt die Abwehr."},{s:"B:",t:"Seine Abwehr vielleicht, seinen Verstand nicht."}],use:"Colloquial; calling behavior crazy (can sound rude)."},
+{n:80,theme:"essen",lvl:"B2",reg:"n",de:"Ein Haar in der Suppe finden",lit:"to find a hair in the soup",en:"to find fault with everything / find the catch",fa:"مو لای درز پیدا کردن / ایراد گرفتن",etym:"One hair ruins the whole soup for the picky eater — always something to complain about.",dia:[{s:"A:",t:"Das Angebot ist perfekt."},{s:"B:",t:"Trotzdem findet er bestimmt ein Haar in der Suppe."},{s:"A:",t:"Es gibt keine Suppe, es ist ein Vertrag."},{s:"B:",t:"Dann findet er eben ein Haar im Vertrag."}],use:"Neutral; nitpicking, always spotting a flaw."},
+{n:81,theme:"konflikt",lvl:"C1",reg:"f",de:"Jemanden an den Pranger stellen",lit:"to put someone in the pillory",en:"to publicly shame / pillory someone",fa:"کسی را رسوای عام کردن / به چوبهٔ ننگ بستن",etym:"The medieval pillory exposed offenders in the town square for everyone to mock.",dia:[{s:"A:",t:"Die Zeitung nennt alle Namen."},{s:"B:",t:"So stellt man Leute öffentlich an den Pranger."},{s:"A:",t:"Aber sie haben es verdient."},{s:"B:",t:"Das entscheidet ein Gericht, kein Boulevardblatt."}],use:"Formal/journalistic; public condemnation."},
+{n:82,theme:"tiere",lvl:"C1",reg:"n",de:"Das Pferd von hinten aufzäumen",lit:"to bridle the horse from behind",en:"to put the cart before the horse / do it backwards",fa:"کار را وارونه انجام دادن / سرنا را از سر گشادش زدن",etym:"You bridle a horse at the head, not the tail — doing it backwards is absurd.",dia:[{s:"A:",t:"Wir machen erst die Werbung, dann das Produkt."},{s:"B:",t:"Das heißt, das Pferd von hinten aufzäumen."},{s:"A:",t:"Aber die Werbung wird grandios!"},{s:"B:",t:"Für ein Produkt, das es nicht gibt — grandios."}],use:"Neutral; doing things in the wrong order."},
+{n:83,theme:"alltag",lvl:"C1",reg:"f",de:"Die Spreu vom Weizen trennen",lit:"to separate the chaff from the wheat",en:"to separate the wheat from the chaff",fa:"سره را از ناسره جدا کردن",etym:"Threshing grain: the worthless husks (Spreu) blow away, the good wheat stays.",dia:[{s:"A:",t:"200 Bewerbungen sind eingegangen."},{s:"B:",t:"Jetzt heißt es, die Spreu vom Weizen zu trennen."},{s:"A:",t:"Wie fangen wir an?"},{s:"B:",t:"Alle, die 'Komputer' schreiben — Spreu."}],use:"Formal/neutral; sorting the good from the bad."},
+{n:84,theme:"alltag",lvl:"C1",reg:"n",de:"Jemanden auf die Folter spannen",lit:"to stretch someone on the rack",en:"to keep someone in suspense",fa:"کسی را در خماری گذاشتن / بلاتکلیف نگه داشتن",etym:"From the medieval torture rack — drawing out the agony, here the suspense.",dia:[{s:"A:",t:"Hast du den Job bekommen oder nicht?!"},{s:"B:",t:"Hmm... soll ich's sagen?"},{s:"A:",t:"Spann mich nicht auf die Folter!"},{s:"B:",t:"Na gut — ja!"}],use:"Neutral; deliberately delaying news."},
+{n:85,theme:"essen",lvl:"C1",reg:"n",de:"In den sauren Apfel beißen",lit:"to bite into the sour apple",en:"to bite the bullet / grin and bear it",fa:"دندان روی جگر گذاشتن / به ناچار تن دادن",etym:"Sometimes the only apple left is the sour one — you bite anyway because you must.",dia:[{s:"A:",t:"Der Zahnarzt schon wieder..."},{s:"B:",t:"Da musst du in den sauren Apfel beißen."},{s:"A:",t:"Mit welchem Zahn denn noch?"},{s:"B:",t:"Touché."}],use:"Neutral; doing something unpleasant but necessary."},
+{n:86,theme:"koerper",lvl:"B2",reg:"n",de:"Jemandem den Rücken kehren",lit:"to turn one's back to someone",en:"to turn one's back on someone / abandon them",fa:"به کسی پشت کردن / رها کردن",etym:"Literally turning away — the body language of rejection.",dia:[{s:"A:",t:"Als es schwierig wurde, war keiner mehr da."},{s:"B:",t:"Alle haben ihm den Rücken gekehrt."},{s:"A:",t:"Du nicht?"},{s:"B:",t:"Nein, ich steh noch da — mit Snacks."}],use:"Neutral; rejecting or abandoning someone."},
+{n:87,theme:"alltag",lvl:"C1",reg:"f",de:"Auf keinen gemeinsamen Nenner kommen",lit:"to come to no common denominator",en:"to fail to find common ground",fa:"به توافق نرسیدن / به نقطهٔ مشترک نرسیدن",etym:"In maths you need a common denominator to add fractions — no shared base, no agreement.",dia:[{s:"A:",t:"Und, habt ihr euch geeinigt?"},{s:"B:",t:"Nein, wir kommen auf keinen Nenner."},{s:"A:",t:"Worüber streitet ihr?"},{s:"B:",t:"Über die Form des Konferenztisches."}],use:"Formal/neutral; negotiations and disagreements."},
+{n:88,theme:"alltag",lvl:"C1",reg:"n",de:"Den Mantel nach dem Wind hängen",lit:"to hang the coat according to the wind",en:"to be a fair-weather opportunist",fa:"نان به نرخ روز خوردن / بادنجان دور قاب چین",etym:"Turning your coat to whichever way the wind — and the power — blows.",dia:[{s:"A:",t:"Gestern war er gegen den Plan, heute dafür."},{s:"B:",t:"Typisch — er hängt den Mantel nach dem Wind."},{s:"A:",t:"Und wenn der Wind morgen dreht?"},{s:"B:",t:"Dann dreht sich der Mantel mit. Garantiert."}],use:"Neutral, disapproving; opportunistic behavior."},
+{n:89,theme:"alltag",lvl:"C1",reg:"n",de:"Jemanden aus der Bahn werfen",lit:"to throw someone off the track",en:"to throw someone off course / knock them sideways",fa:"کسی را از پا انداختن / زندگی کسی را به‌هم ریختن",etym:"A train derailed off its rails — a life knocked off course.",dia:[{s:"A:",t:"Nach der Trennung war er wochenlang am Boden."},{s:"B:",t:"So was kann einen total aus der Bahn werfen."},{s:"A:",t:"Wie geht's ihm jetzt?"},{s:"B:",t:"Wieder auf Schiene — langsamer Zug, aber er fährt."}],use:"Neutral; a blow that destabilizes someone."},
+{n:90,theme:"erfolg",lvl:"B2",reg:"n",de:"Das Handtuch werfen",lit:"to throw the towel",en:"to throw in the towel / give up",fa:"حوله را انداختن / تسلیم شدن",etym:"A boxer's corner throws a towel into the ring to stop the fight — surrender.",dia:[{s:"A:",t:"Drei Absagen in einer Woche..."},{s:"B:",t:"Wirf jetzt nicht das Handtuch!"},{s:"A:",t:"Ich hab gar kein Handtuch mehr."},{s:"B:",t:"Gut, dann kannst du auch nicht aufgeben."}],use:"Neutral; giving up after a struggle."},
+{n:91,theme:"alltag",lvl:"B2",reg:"n",de:"Unter den Teppich kehren",lit:"to sweep under the carpet",en:"to sweep under the rug",fa:"زیر فرش جارو کردن / ماست‌مالی کردن",etym:"Hiding the dirt under the rug so the room looks clean — hiding the problem, not solving it.",dia:[{s:"A:",t:"Niemand spricht über den Fehler."},{s:"B:",t:"Man hat ihn unter den Teppich gekehrt."},{s:"A:",t:"Und wenn jemand den Teppich hebt?"},{s:"B:",t:"Dann brauchen wir einen größeren Teppich."}],use:"Neutral; hiding a problem."},
+{n:92,theme:"alltag",lvl:"C1",reg:"f",de:"Den Vorhang fallen lassen",lit:"to let the curtain fall",en:"to bring down the curtain / end something",fa:"پرده را پایین انداختن / به پایان رساندن",etym:"When the theatre curtain falls, the show is over.",dia:[{s:"A:",t:"Nach 20 Jahren schließt das Theater."},{s:"B:",t:"Schade, dass man den Vorhang fallen lässt."},{s:"A:",t:"Eine letzte Vorstellung?"},{s:"B:",t:"Ja — Titel: 'Tschüss'."}],use:"Formal/neutral; bringing something to a close."},
+{n:93,theme:"wahrheit",lvl:"C1",reg:"n",de:"Eine Leiche im Keller haben",lit:"to have a corpse in the cellar",en:"to have a skeleton in the closet",fa:"راز شرم‌آور داشتن / مرده‌ای در کمد داشتن",etym:"A dark secret hidden where no guest goes — down in the cellar.",dia:[{s:"A:",t:"Der Politiker wirkt so sauber."},{s:"B:",t:"Wer weiß, vielleicht hat er eine Leiche im Keller."},{s:"A:",t:"Im echten Keller?"},{s:"B:",t:"Nein — im metaphorischen. Hoffentlich."}],use:"Neutral; a hidden, damaging secret."},
+{n:94,theme:"alltag",lvl:"C1",reg:"n",de:"Jemandem das Wasser nicht reichen können",lit:"cannot reach someone the water",en:"can't hold a candle to someone",fa:"به گرد کسی نرسیدن / حریف کسی نشدن",etym:"A servant not even good enough to hand the master the washing water — far below them.",dia:[{s:"A:",t:"Bist du auch so ein guter Koch wie sie?"},{s:"B:",t:"Nein, ich kann ihr das Wasser nicht reichen."},{s:"A:",t:"So schlecht?"},{s:"B:",t:"Mein Highlight ist Toast. Verbrannter Toast."}],use:"Neutral; being far inferior to someone."},
+{n:95,theme:"alltag",lvl:"B2",reg:"n",de:"Auf Sand bauen",lit:"to build on sand",en:"to build on shaky foundations",fa:"بر شن بنا کردن / پایه‌ای سست داشتن",etym:"From the biblical parable — a house on sand collapses when the storm comes.",dia:[{s:"A:",t:"Das ganze Geschäft hängt an einem einzigen Kunden."},{s:"B:",t:"Das heißt, auf Sand zu bauen."},{s:"A:",t:"Aber es ist ein sehr treuer Kunde."},{s:"B:",t:"Sand ist auch sehr treu — bis zur Flut."}],use:"Neutral; relying on something unstable."},
+{n:96,theme:"alltag",lvl:"B2",reg:"n",de:"Ins kalte Wasser springen",lit:"to jump into cold water",en:"to take the plunge / dive in at the deep end",fa:"دل به دریا زدن / یکباره وارد شدن",etym:"No slow wading — just jump in and learn fast.",dia:[{s:"A:",t:"Ich hab den Job ohne Erfahrung angenommen."},{s:"B:",t:"Mutig — direkt ins kalte Wasser gesprungen."},{s:"A:",t:"Es ist wirklich kalt."},{s:"B:",t:"Schwimm einfach, das wärmt."}],use:"Neutral; doing something new and unprepared."},
+{n:97,theme:"alltag",lvl:"C1",reg:"f",de:"Ein zweischneidiges Schwert sein",lit:"to be a double-edged sword",en:"to be a double-edged sword",fa:"تیغ دودم بودن / شمشیر دولبه",etym:"A blade sharp on both sides cuts the one who swings it too.",dia:[{s:"A:",t:"Social Media bringt viele Kunden."},{s:"B:",t:"Klar, aber es ist ein zweischneidiges Schwert."},{s:"A:",t:"Wieso?"},{s:"B:",t:"Ein böser Kommentar — und das Schwert zeigt auf dich."}],use:"Formal/neutral; something with clear pros and cons."},
+{n:98,theme:"alltag",lvl:"C1",reg:"u",de:"Den Karren in den Dreck fahren",lit:"to drive the cart into the mud",en:"to make a real mess of things",fa:"گند زدن به اوضاع / کار را خراب کردن",etym:"A cart stuck deep in mud — a situation badly mismanaged.",dia:[{s:"A:",t:"Das Projekt ist total gescheitert."},{s:"B:",t:"Die Leitung hat den Karren in den Dreck gefahren."},{s:"A:",t:"Und jetzt?"},{s:"B:",t:"Jetzt suchen sie jemanden, der ihn rauszieht. Rate mal, wen."}],use:"Colloquial; mismanaging something badly."},
+{n:99,theme:"alltag",lvl:"B1",reg:"n",de:"Auf Nummer sicher gehen",lit:"to go on number safe",en:"to play it safe",fa:"محتاط بودن / جانب احتیاط را گرفتن",etym:"Choosing the 'safe number/option' rather than gambling.",dia:[{s:"A:",t:"Soll ich die Tickets jetzt buchen?"},{s:"B:",t:"Ja, geh lieber auf Nummer sicher."},{s:"A:",t:"Und wenn wir doch nicht fahren?"},{s:"B:",t:"Dann gehen wir auf Nummer 'verschoben'."}],use:"Neutral; choosing the safe option."},
+{n:100,theme:"koerper",lvl:"B2",reg:"n",de:"Kühlen Kopf bewahren",lit:"to keep a cool head",en:"to keep a cool head / stay calm",fa:"خونسردی خود را حفظ کردن / آرام ماندن",etym:"A 'cool' head thinks clearly; a hot one panics.",dia:[{s:"A:",t:"Alles geht gerade schief!"},{s:"B:",t:"Ruhig — kühlen Kopf bewahren."},{s:"A:",t:"Wie bleibst du so gelassen?"},{s:"B:",t:"Innerlich renne ich auch schreiend im Kreis."}],use:"Neutral; staying calm under pressure."},
+{n:101,theme:"alltag",lvl:"C1",reg:"n",de:"Die Alarmglocken läuten hören",lit:"to hear the alarm bells ring",en:"alarm bells start ringing / to sense danger",fa:"زنگ خطر به صدا درآمدن / بو بردن از خطر",etym:"Old towns rang bells to warn of fire or attack — your inner bells warn of trouble.",dia:[{s:"A:",t:"Er wollte plötzlich mein Passwort wissen."},{s:"B:",t:"Da hätten bei mir die Alarmglocken geläutet."},{s:"A:",t:"Bei mir haben sie geläutet."},{s:"B:",t:"Und du hast es trotzdem gesagt?"}],use:"Neutral; sensing that something is wrong."},
+{n:102,theme:"alltag",lvl:"C1",reg:"n",de:"Den Bogen überspannen",lit:"to overstretch the bow",en:"to push one's luck / go too far",fa:"زیاده‌روی کردن / کاسهٔ صبر کسی را لبریز کردن",etym:"Pull a bow too far and it snaps — overdoing it until it breaks.",dia:[{s:"A:",t:"Er will jetzt auch noch eine vierte Pause."},{s:"B:",t:"Langsam überspannt er den Bogen."},{s:"A:",t:"Soll ich was sagen?"},{s:"B:",t:"Warte — der Bogen sagt's gleich selbst. *knack*"}],use:"Neutral; overdoing it until patience snaps."},
+{n:103,theme:"alltag",lvl:"B2",reg:"n",de:"In den Kinderschuhen stecken",lit:"to be in children's shoes",en:"to be in its infancy / early stages",fa:"در مراحل ابتدایی بودن / نوپا بودن",etym:"Still wearing little kids' shoes = not grown up yet.",dia:[{s:"A:",t:"Gibt's das schon als fertiges Produkt?"},{s:"B:",t:"Nein, die Technik steckt noch in den Kinderschuhen."},{s:"A:",t:"Wann wird sie erwachsen?"},{s:"B:",t:"Sobald sie laufen kann, ohne zu stürzen."}],use:"Neutral; an early-stage, undeveloped thing."},
+{n:104,theme:"alltag",lvl:"C1",reg:"f",de:"Den Blick für das Wesentliche verlieren",lit:"to lose the view for the essential",en:"to lose sight of what really matters",fa:"اصل ماجرا را گم کردن / تمرکز روی نکات مهم را از دست دادن",etym:"Staring at tiny details until the big, important thing slips out of focus.",dia:[{s:"A:",t:"Wir streiten seit einer Stunde über die Schriftart."},{s:"B:",t:"Wir verlieren den Blick fürs Wesentliche."},{s:"A:",t:"Was war nochmal das Wesentliche?"},{s:"B:",t:"Genau das ist das Problem."}],use:"Formal/neutral; getting lost in details."},
+{n:105,theme:"alltag",lvl:"B2",reg:"n",de:"Ein unbeschriebenes Blatt sein",lit:"to be an unwritten sheet",en:"to be an unknown quantity / a blank slate",fa:"ناشناخته بودن / صفحهٔ سفید",etym:"A blank page — nothing written on it yet, no history.",dia:[{s:"A:",t:"Was weißt du über den neuen Kollegen?"},{s:"B:",t:"Nichts, er ist noch ein unbeschriebenes Blatt."},{s:"A:",t:"Dann fragen wir ihn aus."},{s:"B:",t:"Vorsicht, manche Blätter beschreiben sich schnell selbst."}],use:"Neutral; someone with no track record yet."},
+{n:106,theme:"koerper",lvl:"C1",reg:"f",de:"Jemandem die Stirn bieten",lit:"to offer someone the forehead",en:"to stand up to someone / defy them",fa:"در برابر کسی ایستادن / قد علم کردن",etym:"Facing an opponent head-on, forehead forward, instead of backing down.",dia:[{s:"A:",t:"Alle hatten Angst vor ihm."},{s:"B:",t:"Aber sie hat ihm die Stirn geboten."},{s:"A:",t:"Und dann?"},{s:"B:",t:"Dann hatte plötzlich er Angst."}],use:"Formal/neutral; bravely opposing someone."},
+{n:107,theme:"alltag",lvl:"B2",reg:"u",de:"Den Bach runtergehen",lit:"to go down the brook",en:"to go down the drain / fall apart",fa:"به گند کشیده شدن / رو به نابودی رفتن",etym:"Like something dropped in a stream, carried away and lost.",dia:[{s:"A:",t:"Wie läuft die Firma?"},{s:"B:",t:"Alles geht den Bach runter."},{s:"A:",t:"So schlimm?"},{s:"B:",t:"Der Bach hat schon Stromschnellen."}],use:"Colloquial; deteriorating, going to ruin."},
+{n:108,theme:"alltag",lvl:"B2",reg:"n",de:"Luftschlösser bauen",lit:"to build castles in the air",en:"to build castles in the air / daydream unrealistically",fa:"خیال‌بافی کردن / کاخ آرزو ساختن",etym:"Castles with no ground beneath them — beautiful, impossible dreams.",dia:[{s:"A:",t:"Wenn ich im Lotto gewinne, kauf ich eine Insel."},{s:"B:",t:"Träum weiter — du baust Luftschlösser."},{s:"A:",t:"Aber schöne!"},{s:"B:",t:"Mit Aussicht aufs Nichts."}],use:"Neutral; unrealistic dreaming."},
+{n:109,theme:"geld",lvl:"C1",reg:"n",de:"Am Hungertuch nagen",lit:"to gnaw at the hunger cloth",en:"to be on the breadline / live in poverty",fa:"نان شب نداشتن / در فقر دست‌وپا زدن",etym:"The 'Hungertuch' was a Lenten cloth in churches; 'nagen' at it pictures having literally nothing else.",dia:[{s:"A:",t:"Geht's der Familie gut?"},{s:"B:",t:"Sie nagen leider am Hungertuch."},{s:"A:",t:"Können wir helfen?"},{s:"B:",t:"Ja — fangen wir mit einem echten Abendessen an."}],use:"Neutral (often ironic); extreme poverty."},
+{n:110,theme:"konflikt",lvl:"C1",reg:"n",de:"Auf die schiefe Bahn geraten",lit:"to get on the crooked track",en:"to go off the rails / fall into bad ways",fa:"به راه خطا افتادن / منحرف شدن",etym:"A sloping, crooked track that pulls you downward into trouble.",dia:[{s:"A:",t:"Was ist aus ihm geworden?"},{s:"B:",t:"Schlechte Freunde — er ist auf die schiefe Bahn geraten."},{s:"A:",t:"Kann man ihn zurückholen?"},{s:"B:",t:"Vielleicht — wenn die Bahn wieder gerade wird."}],use:"Neutral; drifting into crime or bad habits."},
+{n:111,theme:"tiere",lvl:"B2",reg:"n",de:"Ein alter Hase sein",lit:"to be an old hare",en:"to be an old hand / a seasoned pro",fa:"گرگ باران‌دیده بودن / کارکشته بودن",etym:"An old hare has survived many hunts — it knows every trick.",dia:[{s:"A:",t:"Schaffst du den Notfall allein?"},{s:"B:",t:"Klar, ich bin ein alter Hase."},{s:"A:",t:"Wie lange machst du das schon?"},{s:"B:",t:"Länger, als du Schnürsenkel binden kannst."}],use:"Neutral; a very experienced person."},
+{n:112,theme:"alltag",lvl:"C1",reg:"u",de:"Aus dem Nähkästchen plaudern",lit:"to chat from the sewing box",en:"to spill the inside details / dish the gossip",fa:"از رازهای پشت‌پرده گفتن / حرف‌های خودمانی زدن",etym:"The old sewing box held private bits and bobs — opening it means sharing personal stories.",dia:[{s:"A:",t:"Wie war's früher mit den Promis?"},{s:"B:",t:"Oh, da kann ich aus dem Nähkästchen plaudern."},{s:"A:",t:"Erzähl!"},{s:"B:",t:"Erst die Tür zu — manche Nadeln stechen noch."}],use:"Colloquial; sharing private, insider stories."},
+{n:113,theme:"alltag",lvl:"B2",reg:"n",de:"Jemandem den roten Teppich ausrollen",lit:"to roll out the red carpet for someone",en:"to roll out the red carpet",fa:"فرش قرمز پهن کردن / استقبال شاهانه",etym:"The red carpet of state visits and film premieres — a grand welcome.",dia:[{s:"A:",t:"Sie empfangen den Kunden wie einen König."},{s:"B:",t:"Sie rollen ihm den roten Teppich aus."},{s:"A:",t:"Für mich gab's nur eine Fußmatte."},{s:"B:",t:"Immerhin stand 'Willkommen' drauf."}],use:"Neutral; a grand, special welcome."},
+{n:114,theme:"alltag",lvl:"C1",reg:"n",de:"Die Fäden in der Hand halten",lit:"to hold the threads in the hand",en:"to pull the strings / be in control",fa:"نخ‌ها را در دست داشتن / همه‌کاره بودن",etym:"Like a puppeteer holding all the strings — quietly controlling everything.",dia:[{s:"A:",t:"Wer entscheidet hier eigentlich?"},{s:"B:",t:"Im Hintergrund hält sie alle Fäden in der Hand."},{s:"A:",t:"Sie sagt aber nie viel."},{s:"B:",t:"Muss sie nicht — sie zieht ja nur."}],use:"Neutral; quietly controlling things."},
+{n:115,theme:"alltag",lvl:"B2",reg:"n",de:"Über Gott und die Welt reden",lit:"to talk about God and the world",en:"to chat about anything and everything",fa:"از هر دری سخن گفتن / گپ زدن دربارهٔ همه‌چیز",etym:"From the highest topic (God) down to the whole world — i.e. about literally everything.",dia:[{s:"A:",t:"Worüber habt ihr so lange geredet?"},{s:"B:",t:"Och, über Gott und die Welt."},{s:"A:",t:"Drei Stunden lang?"},{s:"B:",t:"Die Welt ist groß, Gott geduldig."}],use:"Neutral; relaxed, wide-ranging chit-chat."},
+{n:116,theme:"alltag",lvl:"C1",reg:"n",de:"Auf Biegen oder Brechen",lit:"on bending or breaking",en:"by hook or by crook / at all costs",fa:"به هر قیمتی که شده",etym:"Either it bends to your will or it breaks — but you push through no matter what.",dia:[{s:"A:",t:"Wir müssen heute fertig werden."},{s:"B:",t:"Auf Biegen oder Brechen."},{s:"A:",t:"Und wenn was bricht?"},{s:"B:",t:"Dann war's wenigstens nicht das Biegen."}],use:"Neutral; determined to succeed no matter what."},
+{n:117,theme:"tiere",lvl:"B2",reg:"u",de:"Ein dickes Fell haben",lit:"to have a thick fur",en:"to have a thick skin",fa:"پوست‌کلفت بودن / به دل نگرفتن",etym:"A thick coat keeps the cold — and the insults — from getting through.",dia:[{s:"A:",t:"Die Kommentare unter deinem Video sind echt gemein."},{s:"B:",t:"Zum Glück hab ich ein dickes Fell."},{s:"A:",t:"Wie dick genau?"},{s:"B:",t:"Wintermantel-dick."}],use:"Colloquial; not easily hurt by criticism."},
+{n:118,theme:"essen",lvl:"C1",reg:"n",de:"Jemandem reinen Wein einschenken",lit:"to pour someone pure wine",en:"to tell someone the plain truth",fa:"رک و راست حقیقت را گفتن / صاف و پوست‌کنده",etym:"Honest innkeepers served wine 'pure', unwatered — telling the unmixed truth.",dia:[{s:"A:",t:"Sag mir die Wahrheit über die Diagnose."},{s:"B:",t:"Gut, ich schenke dir reinen Wein ein."},{s:"A:",t:"Wie schlimm?"},{s:"B:",t:"Du musst eine Woche auf Kaffee verzichten."}],use:"Neutral; being honest, even when unpleasant."},
+{n:119,theme:"alltag",lvl:"B2",reg:"n",de:"Gegen den Strom schwimmen",lit:"to swim against the current",en:"to swim against the tide / go one's own way",fa:"خلاف جریان آب شنا کردن / مخالف جریان رفتن",etym:"Harder, but it's how you go your own way instead of drifting with everyone.",dia:[{s:"A:",t:"Alle kaufen das, nur du nicht."},{s:"B:",t:"Ich schwimm gern gegen den Strom."},{s:"A:",t:"Wird das nicht anstrengend?"},{s:"B:",t:"Doch — aber die Aussicht ist besser."}],use:"Neutral; going against the majority."},
+{n:120,theme:"alltag",lvl:"C1",reg:"n",de:"Den Wald vor lauter Bäumen nicht sehen",lit:"to not see the forest for all the trees",en:"can't see the forest for the trees",fa:"از نزدیکی، کل ماجرا را ندیدن",etym:"Standing too close to single trees, you miss the whole forest — the big picture.",dia:[{s:"A:",t:"Die Lösung steht doch ganz oben auf Seite eins!"},{s:"B:",t:"Stimmt — ich hab den Wald vor lauter Bäumen nicht gesehen."},{s:"A:",t:"Du hast 80 Seiten gelesen."},{s:"B:",t:"Und Seite eins zuletzt."}],use:"Neutral; missing the big picture amid details."},
+{n:121,theme:"liebe",lvl:"B2",reg:"n",de:"In festen Händen sein",lit:"to be in firm hands",en:"to be taken / in a committed relationship",fa:"نامزد یا متعهد بودن / دل در گرو کسی داشتن",etym:"'Held firmly' by a partner — no longer single.",dia:[{s:"A:",t:"Ist sie noch Single?"},{s:"B:",t:"Nein, sie ist in festen Händen."},{s:"A:",t:"Seit wann?"},{s:"B:",t:"Seit sie dein 'subtiles' Anstarren bemerkt hat."}],use:"Neutral; not available romantically."},
+{n:122,theme:"liebe",lvl:"B1",reg:"n",de:"Jemandem das Herz brechen",lit:"to break someone's heart",en:"to break someone's heart",fa:"دل کسی را شکستن",etym:"The heart as the seat of love — broken when love is lost.",dia:[{s:"A:",t:"Er hat sie per SMS verlassen."},{s:"B:",t:"Damit hat er ihr das Herz gebrochen."},{s:"A:",t:"Per SMS!"},{s:"B:",t:"Wenigstens war's nicht als Gruppennachricht."}],use:"Neutral; causing deep emotional pain."},
+{n:123,theme:"alltag",lvl:"C1",reg:"n",de:"Auf der Strecke bleiben",lit:"to remain on the track",en:"to fall by the wayside / lose out",fa:"از قافله عقب ماندن / قربانی شدن",etym:"Like a runner who collapses on the route and can't finish — left behind.",dia:[{s:"A:",t:"Bei der Reform verlieren viele ihren Job."},{s:"B:",t:"Die Kleinen bleiben mal wieder auf der Strecke."},{s:"A:",t:"Und die Großen?"},{s:"B:",t:"Die fahren im Bus an der Strecke vorbei."}],use:"Neutral; being left behind or neglected."},
+{n:124,theme:"alltag",lvl:"C1",reg:"n",de:"Die erste Geige spielen",lit:"to play the first violin",en:"to call the shots / be the lead",fa:"ساز اول را زدن / حرف اول را زدن",etym:"In an orchestra the first violin leads the section — the top role.",dia:[{s:"A:",t:"Wer leitet das Team wirklich?"},{s:"B:",t:"Sie spielt klar die erste Geige."},{s:"A:",t:"Und der offizielle Chef?"},{s:"B:",t:"Der spielt Triangel."}],use:"Neutral; being the dominant, leading figure."},
+{n:125,theme:"tiere",lvl:"C1",reg:"u",de:"Ins Gras beißen",lit:"to bite into the grass",en:"to bite the dust / to die",fa:"به خاک افتادن / مردن (عامیانه)",etym:"A fallen fighter ends face-down in the grass — biting it.",dia:[{s:"A:",t:"Im Film stirbt der Bösewicht am Ende."},{s:"B:",t:"Gut, dass der ins Gras beißt."},{s:"A:",t:"Du klingst zufrieden."},{s:"B:",t:"Zwei Stunden auf diesen Biss gewartet!"}],use:"Colloquial, dark humor; to die."},
+{n:126,theme:"alltag",lvl:"B2",reg:"n",de:"Ein Spätzünder sein",lit:"to be a late igniter",en:"to be a late bloomer / slow to get going",fa:"دیرشکوفا بودن / دیر راه افتادن",etym:"From an engine or firework that ignites late — gets going only after a delay. (This replaces the non-standard 'ein Schläfer sein'.)",dia:[{s:"A:",t:"In der Schule war er Durchschnitt, jetzt leitet er eine Firma."},{s:"B:",t:"Ein echter Spätzünder."},{s:"A:",t:"Bei mir dauert's auch noch."},{s:"B:",t:"Keine Sorge, manche zünden erst zur Rente."}],use:"Neutral; someone who succeeds or reacts late."},
+{n:127,theme:"alltag",lvl:"C1",reg:"u",de:"Auf den Busch klopfen",lit:"to tap on the bush",en:"to sound someone out / fish for information",fa:"سرنخ گرفتن / زیرزیرکی پرس‌وجو کردن",etym:"Hunters tapped bushes to see what would jump out — testing to see what info appears.",dia:[{s:"A:",t:"Weißt du, ob sie kündigen will?"},{s:"B:",t:"Keine Ahnung, ich klopf mal auf den Busch."},{s:"A:",t:"Subtil bitte."},{s:"B:",t:"Klar — ich frag sie einfach beiläufig dreimal."}],use:"Colloquial; subtly probing for information."},
+{n:128,theme:"alltag",lvl:"B2",reg:"u",de:"Jemandem auf den Schlips treten",lit:"to step on someone's tie",en:"to step on someone's toes / offend them",fa:"به کسی برخوردن / دلخور کردن",etym:"'Schlips' (tie) jokingly stands for someone's pride — stepping on it bruises their ego.",dia:[{s:"A:",t:"War mein Witz zu hart?"},{s:"B:",t:"Ein bisschen — du bist ihm auf den Schlips getreten."},{s:"A:",t:"Er trägt doch gar keinen Schlips."},{s:"B:",t:"Den metaphorischen schon — und der war teuer."}],use:"Colloquial; unintentionally offending someone."},
+{n:129,theme:"alltag",lvl:"B1",reg:"n",de:"Böse Überraschungen erleben",lit:"to experience evil surprises",en:"to get a nasty surprise",fa:"با غافلگیری ناخوشایند روبه‌رو شدن",etym:"A 'surprise', but the unpleasant kind nobody wants.",dia:[{s:"A:",t:"Hast du die Stromrechnung gesehen?"},{s:"B:",t:"Ja, da erlebt man böse Überraschungen."},{s:"A:",t:"Wie hoch?"},{s:"B:",t:"Sagen wir: Kerzen sind wieder im Trend."}],use:"Neutral; unpleasant, unexpected outcomes."},
+{n:130,theme:"alltag",lvl:"B2",reg:"n",de:"Etwas an den Nagel hängen",lit:"to hang something on the nail",en:"to give something up / hang it up",fa:"چیزی را کنار گذاشتن / کنار کشیدن",etym:"Like hanging up your tools or boots for good — quitting an activity.",dia:[{s:"A:",t:"Spielst du noch Profifußball?"},{s:"B:",t:"Nein, ich hab die Karriere an den Nagel gehängt."},{s:"A:",t:"Und der Nagel?"},{s:"B:",t:"Hält. Im Gegensatz zu meinem Knie."}],use:"Neutral; quitting an activity or career."},
+{n:131,theme:"alltag",lvl:"C1",reg:"n",de:"Jemandem ein Schnippchen schlagen",lit:"to give someone a little finger-snap",en:"to outwit someone / play a clever trick on them",fa:"کلک زدن به کسی / سر کسی را کلاه گذاشتن",etym:"An old 'Schnippchen' (finger-snap) was a cheeky gesture of triumph after a clever trick.",dia:[{s:"A:",t:"Wie bist du an die letzten Karten gekommen?"},{s:"B:",t:"Ich hab dem Algorithmus ein Schnippchen geschlagen."},{s:"A:",t:"Wie das?"},{s:"B:",t:"Drei Browser, ein Plan, null Schlaf."}],use:"Neutral; cleverly getting the better of someone or something."},
+{n:132,theme:"alltag",lvl:"B2",reg:"n",de:"Den Anschluss verpassen",lit:"to miss the connection (train)",en:"to miss the boat / fall behind",fa:"از قافله عقب ماندن / فرصت را از دست دادن",etym:"Miss your connecting train and you're left behind on the platform — too late. (This replaces the non-idiomatic 'die Sprechstunde verpassen'.)",dia:[{s:"A:",t:"Alle lernen KI, nur ich nicht."},{s:"B:",t:"Pass auf, dass du nicht den Anschluss verpasst."},{s:"A:",t:"Ich fang morgen an."},{s:"B:",t:"Sagtest du letztes Jahr — am selben Bahnsteig."}],use:"Neutral; missing your chance or falling behind a trend."},
+{n:133,theme:"alltag",lvl:"C1",reg:"n",de:"Farbe bekennen",lit:"to confess color (in cards)",en:"to show one's true colors / take a clear stand",fa:"موضع خود را روشن کردن / رنگ خود را نشان دادن",etym:"In card games you must 'follow suit' (Farbe bekennen) — show which side you're on.",dia:[{s:"A:",t:"Bist du nun dafür oder dagegen?"},{s:"B:",t:"Okay, ich bekenne Farbe: dagegen."},{s:"A:",t:"Endlich mal klar."},{s:"B:",t:"War auch anstrengend, so lange grau zu bleiben."}],use:"Neutral; committing to a clear position."},
+{n:134,theme:"alltag",lvl:"B1",reg:"n",de:"Das Eis brechen",lit:"to break the ice",en:"to break the ice",fa:"یخ را شکستن / فضا را باز کردن",etym:"Ships once had to break the ice to open a frozen route — here, thawing a frozen, awkward mood.",dia:[{s:"A:",t:"Am Anfang waren alle so still."},{s:"B:",t:"Dann hat dein Witz das Eis gebrochen."},{s:"A:",t:"Es war ein schlechter Witz."},{s:"B:",t:"Eben — alle haben aus Mitleid gelacht."}],use:"Neutral; easing initial social tension."},
+{n:135,theme:"geld",lvl:"B2",reg:"u",de:"Auf Pump leben",lit:"to live on 'pump'",en:"to live on credit / borrowed money",fa:"قرضی زندگی کردن / با وام و نسیه",etym:"'Pump' is old slang for borrowing — living entirely on borrowed cash.",dia:[{s:"A:",t:"Wie kann er sich das alles leisten?"},{s:"B:",t:"Gar nicht — er lebt auf Pump."},{s:"A:",t:"Und die Schulden?"},{s:"B:",t:"Die leben auch auf Pump."}],use:"Colloquial; living on debt."},
+{n:136,theme:"koerper",lvl:"B1",reg:"n",de:"Ein Auge auf etwas haben",lit:"to have an eye on something",en:"to keep an eye on something",fa:"حواس به چیزی بودن / زیر نظر داشتن",etym:"Keeping one eye fixed on something to watch over it.",dia:[{s:"A:",t:"Kannst du kurz auf meine Tasche aufpassen?"},{s:"B:",t:"Klar, ich hab ein Auge drauf."},{s:"A:",t:"Danke!"},{s:"B:",t:"*zwei Minuten später* Welche Tasche nochmal?"}],use:"Neutral; watching or guarding something."},
+{n:137,theme:"wahrheit",lvl:"C1",reg:"f",de:"Licht ins Dunkel bringen",lit:"to bring light into the dark",en:"to shed light on something",fa:"روشن کردن قضیه / پرده برداشتن از معما",etym:"A lamp in a dark room — making a confusing matter clear.",dia:[{s:"A:",t:"Keiner weiß, was wirklich passiert ist."},{s:"B:",t:"Der Bericht soll Licht ins Dunkel bringen."},{s:"A:",t:"Und wenn er nichts findet?"},{s:"B:",t:"Dann bleibt's gemütlich dunkel."}],use:"Formal/neutral; clarifying a confusing matter."},
+{n:138,theme:"wahrheit",lvl:"B2",reg:"n",de:"Die Wände haben Ohren",lit:"the walls have ears",en:"the walls have ears",fa:"دیوار موش دارد، موش هم گوش دارد",etym:"A warning from times of spies and informers — someone could always be listening through the wall.",dia:[{s:"A:",t:"Erzähl mir alles, sofort!"},{s:"B:",t:"Pssst, nicht hier — die Wände haben Ohren."},{s:"A:",t:"Es ist niemand da."},{s:"B:",t:"Sag das den Wänden."}],use:"Neutral; warning that others may overhear."},
+{n:139,theme:"wahrheit",lvl:"B2",reg:"n",de:"Eine weiße Weste haben",lit:"to have a white vest",en:"to have a clean record / clean hands",fa:"دامن پاک داشتن / پروندهٔ تمیز",etym:"A spotless white vest = nothing dirty, a clean conscience.",dia:[{s:"A:",t:"Hatte er je Ärger mit dem Gesetz?"},{s:"B:",t:"Nein, er hat eine weiße Weste."},{s:"A:",t:"Komplett weiß?"},{s:"B:",t:"Naja, ein, zwei Kaffeeflecken vielleicht."}],use:"Neutral; being blameless."},
+{n:140,theme:"alltag",lvl:"B2",reg:"u",de:"Auf Draht sein",lit:"to be on wire",en:"to be on the ball / sharp and alert",fa:"سرحال و زرنگ بودن / حواس‌جمع",etym:"From the early telegraph — being 'on the wire' meant connected, quick, informed.",dia:[{s:"A:",t:"Sie hat den Fehler sofort bemerkt."},{s:"B:",t:"Ja, sie ist echt auf Draht."},{s:"A:",t:"Wie schafft sie das morgens?"},{s:"B:",t:"Drei Kaffee, bevor du 'guten Morgen' sagst."}],use:"Colloquial; quick, competent, attentive."},
+{n:141,theme:"tiere",lvl:"C1",reg:"u",de:"Jemandem einen Bären aufbinden",lit:"to tie a bear onto someone",en:"to pull someone's leg / tell a tall tale",fa:"کسی را دست انداختن / چاخان تحویل کسی دادن",etym:"The absurd image of strapping a heavy bear on someone's back unnoticed — an outrageous lie they 'carry' as truth.",dia:[{s:"A:",t:"Mein Onkel hat einen Hai im Gartenteich."},{s:"B:",t:"Jetzt bind mir keinen Bären auf."},{s:"A:",t:"Ehrlich! Ein ganz kleiner Hai."},{s:"B:",t:"Aha. Und der Bär daneben?"}],use:"Colloquial; telling someone a ridiculous lie. (Fresh idiom, replaces a duplicate.)"},
+{n:142,theme:"tiere",lvl:"B2",reg:"u",de:"Hummeln im Hintern haben",lit:"to have bumblebees in one's behind",en:"to have ants in one's pants / can't sit still",fa:"وول خوردن / یک جا بند نشدن",etym:"As if bees were buzzing under you — you simply can't sit still.",dia:[{s:"A:",t:"Setz dich endlich mal hin!"},{s:"B:",t:"Kann ich nicht, ich hab Hummeln im Hintern."},{s:"A:",t:"Schon wieder?"},{s:"B:",t:"Die haben da unten Dauermietvertrag."}],use:"Colloquial; restless and fidgety (often about kids). (Fresh idiom, replaces a duplicate.)"},
+{n:143,theme:"alltag",lvl:"C1",reg:"n",de:"Das Blatt hat sich gewendet",lit:"the leaf/page has turned",en:"the tables have turned",fa:"ورق برگشت / بخت برگشت",etym:"Like turning to a new page — or the wind turning a leaf — the whole situation flips.",dia:[{s:"A:",t:"Früher haben sie über uns gelacht."},{s:"B:",t:"Jetzt hat sich das Blatt gewendet."},{s:"A:",t:"Und sie?"},{s:"B:",t:"Die lachen nicht mehr — sie bewerben sich bei uns."}],use:"Neutral; a complete reversal of fortune."},
+{n:144,theme:"alltag",lvl:"C1",reg:"n",de:"In Hülle und Fülle",lit:"in cover and abundance",en:"in abundance / galore",fa:"به وفور / فراوان",etym:"An old doubling for emphasis — 'Hülle' (covering) and 'Fülle' (fullness) together: more than enough.",dia:[{s:"A:",t:"Reicht das Essen für alle?"},{s:"B:",t:"Klar, wir haben es in Hülle und Fülle."},{s:"A:",t:"Wie viel hast du gekocht?"},{s:"B:",t:"Für uns drei — und gefühlt ein Dorf."}],use:"Neutral; plenty of something."},
+{n:145,theme:"tiere",lvl:"C1",reg:"f",de:"Eulen nach Athen tragen",lit:"to carry owls to Athens",en:"to carry coals to Newcastle / do something pointless",fa:"زیره به کرمان بردن",etym:"Ancient Athens was full of owls (symbol of the city and the goddess Athena) — bringing more was utterly pointless.",dia:[{s:"A:",t:"Ich schenke dem Bäcker selbstgebackenes Brot."},{s:"B:",t:"Das heißt Eulen nach Athen tragen."},{s:"A:",t:"Aber meins ist besonders."},{s:"B:",t:"Besonders mutig, ja."}],use:"Formal/neutral; doing something completely redundant. (Fresh idiom, replaces a duplicate.)"},
+{n:146,theme:"alltag",lvl:"C1",reg:"f",de:"Das Zünglein an der Waage sein",lit:"to be the little pointer on the scale",en:"to be the deciding factor / tip the balance",fa:"زبانهٔ ترازو بودن / عامل تعیین‌کننده",etym:"The tiny needle on a balance scale decides which side wins — the smallest part with the biggest power.",dia:[{s:"A:",t:"Wer entscheidet die Wahl?"},{s:"B:",t:"Die kleine Partei ist das Zünglein an der Waage."},{s:"A:",t:"So wenige Stimmen?"},{s:"B:",t:"Manchmal kippt ein Gramm die ganze Waage."}],use:"Formal/neutral; the decisive element."},
+{n:147,theme:"alltag",lvl:"C1",reg:"n",de:"An einem seidenen Faden hängen",lit:"to hang by a silk thread",en:"to hang by a thread / be extremely precarious",fa:"به مویی بند بودن / لب پرتگاه بودن",etym:"From the legend of the Sword of Damocles, hung above him by a single hair — the thinnest possible hold. (This replaces the non-standard 'den seidenen Faden abschneiden'.)",dia:[{s:"A:",t:"Wie geht's der Firma?"},{s:"B:",t:"Sie hängt an einem seidenen Faden."},{s:"A:",t:"Was hält den Faden?"},{s:"B:",t:"Ein einziger Kunde und sehr viel Hoffnung."}],use:"Neutral; in a very fragile, precarious state."},
+{n:148,theme:"alltag",lvl:"C1",reg:"f",de:"Ins Hintertreffen geraten",lit:"to fall into the rear engagement",en:"to fall behind / lose ground",fa:"عقب افتادن / در موضع ضعف قرار گرفتن",etym:"A military term — the troops left in the rear ('Hintertreffen') are at a disadvantage.",dia:[{s:"A:",t:"Die Konkurrenz ist viel schneller."},{s:"B:",t:"Wir dürfen nicht ins Hintertreffen geraten."},{s:"A:",t:"Was schlägst du vor?"},{s:"B:",t:"Aufholen — oder eine Abkürzung erfinden."}],use:"Formal/neutral; losing a competitive position."},
+{n:149,theme:"alltag",lvl:"C1",reg:"n",de:"Aus allen Wolken fallen",lit:"to fall out of all the clouds",en:"to be utterly stunned / flabbergasted",fa:"شاخ درآوردن / حسابی جا خوردن",etym:"From dreamy 'clouds' you crash to earth when shocking news hits — total surprise.",dia:[{s:"A:",t:"Sie hat gekündigt und ist nach Neuseeland gezogen."},{s:"B:",t:"Was?! Da fall ich aus allen Wolken."},{s:"A:",t:"Niemand hat's geahnt."},{s:"B:",t:"Ich sitze immer noch auf dem Boden."}],use:"Neutral; being completely shocked by news. (Fresh idiom, replaces a duplicate.)"},
+{n:150,theme:"alltag",lvl:"C1",reg:"f",de:"Den Grundstein legen",lit:"to lay the foundation stone",en:"to lay the foundation / groundwork",fa:"سنگ بنا را گذاشتن / پایه‌گذاری کردن",etym:"The ceremonial first stone of a building — the start everything else is built on.",dia:[{s:"A:",t:"Wie hat das alles angefangen?"},{s:"B:",t:"2010 — da haben wir den Grundstein gelegt."},{s:"A:",t:"Und heute?"},{s:"B:",t:"Heute steht das Haus. Und der Grundstein gibt immer noch an."}],use:"Formal/neutral; establishing the basis for something."}
+];
+
+const THEMES = {
+  tiere:{l:"Tiere · Animals",c:"#2E7D32"},
+  koerper:{l:"Körper · Body",c:"#CC0000"},
+  essen:{l:"Essen & Trinken · Food & Drink",c:"#B8860B"},
+  geld:{l:"Geld & Besitz · Money",c:"#1A3A5C"},
+  liebe:{l:"Gefühle & Liebe · Emotions & Love",c:"#C2185B"},
+  glueck:{l:"Glück & Pech · Luck",c:"#6A1B9A"},
+  konflikt:{l:"Streit & Ärger · Conflict",c:"#D84315"},
+  erfolg:{l:"Erfolg & Scheitern · Success & Failure",c:"#00695C"},
+  wahrheit:{l:"Wahrheit & Geheimnis · Truth & Secrets",c:"#455A64"},
+  alltag:{l:"Alltag & Redensarten · Everyday",c:"#5D4037"}
+};
+const REGNAME={f:"formell",n:"neutral",u:"umgangssprachlich"};
+const LVLC={A2:"#2E7D32",B1:"#1A3A5C",B2:"#B8860B",C1:"#CC0000"};
+
+let MODE="browse", Q="", FT=null, FR=null;
+function esc(s){return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function sample(arr,n,not){const p=arr.filter(x=>x!==not);return shuffle(p).slice(0,n);}
+
+/* ---- chips ---- */
+function buildChips(){
+  const used={}; DATA.forEach(d=>used[d.theme]=1);
+  let h='<button class="chip '+(!FT&&!FR?'on':'')+'" style="'+(!FT&&!FR?'background:#1A1A1A':'')+'" onclick="clearF()">Alle</button>';
+  Object.keys(THEMES).forEach(k=>{ if(!used[k])return;
+    h+='<button class="chip" data-th="'+k+'" style="'+(FT===k?'background:'+THEMES[k].c:'')+';'+(FT===k?'color:#fff':'')+'" onclick="setTheme(\''+k+'\')">'+esc(THEMES[k].l.split(" · ")[0])+'</button>';
+  });
+  h+='<span class="sep"></span>';
+  ["A2","B1","B2","C1"].forEach(l=>{ h+='<button class="chip lvl '+(FR==='lvl:'+l?'on':'')+'" onclick="setLvl(\''+l+'\')">'+l+'</button>'; });
+  ["f","n","u"].forEach(r=>{ h+='<button class="chip reg '+(FR==='reg:'+r?'on':'')+'" onclick="setReg(\''+r+'\')">'+REGNAME[r]+'</button>'; });
+  document.getElementById("chips").innerHTML=h;
+}
+function clearF(){FT=null;FR=null;buildChips();renderBrowse();}
+function setTheme(k){FT=(FT===k?null:k);buildChips();renderBrowse();}
+function setLvl(l){FR=(FR==='lvl:'+l?null:'lvl:'+l);buildChips();renderBrowse();}
+function setReg(r){FR=(FR==='reg:'+r?null:'reg:'+r);buildChips();renderBrowse();}
+function onSearch(v){Q=v.toLowerCase().trim();renderBrowse();}
+
+function filtered(){
+  return DATA.filter(d=>{
+    if(FT && d.theme!==FT) return false;
+    if(FR && FR.indexOf("lvl:")===0 && d.lvl!==FR.slice(4)) return false;
+    if(FR && FR.indexOf("reg:")===0 && d.reg!==FR.slice(4)) return false;
+    if(Q){ const blob=(d.de+" "+d.en+" "+d.lit+" "+d.fa+" "+d.use).toLowerCase(); if(blob.indexOf(Q)<0) return false; }
+    return true;
+  });
+}
+
+/* ---- card + mini quiz ---- */
+function card(d){
+  const dia=(d.dia||[]).map(l=>'<div class="dl"><span class="sp">'+esc(l.s)+'</span>'+esc(l.t)+'</div>').join("");
+  const opts=shuffle([d.en].concat(sample(DATA.map(x=>x.en),2,d.en)));
+  const oh=opts.map(o=>'<button class="opt" onclick="qpick(this,'+(o===d.en?1:0)+')">'+esc(o)+'</button>').join("");
+  return '<div class="card">'+
+    '<div class="head"><span class="nr">Nr.'+d.n+'</span><span class="de">'+esc(d.de)+'</span>'+
+      '<span class="badge lvl">'+d.lvl+'</span>'+
+      '<span class="badge" style="background:'+THEMES[d.theme].c+'">'+esc(THEMES[d.theme].l.split(" · ")[0])+'</span></div>'+
+    '<div class="body">'+
+      (d.lit?'<div class="gloss">wörtlich / literally: '+esc(d.lit)+'</div>':'')+
+      '<div class="trow"><div class="t"><span class="tag tag-en">EN</span>'+esc(d.en)+'</div>'+
+        '<div class="t fa fa"><span class="tag tag-fa">FA</span>'+esc(d.fa)+'</div></div>'+
+      (d.etym?'<div class="etym"><b>💡 Merkhilfe / origin:</b> '+esc(d.etym)+'</div>':'')+
+      (dia?'<div class="dia">'+dia+'</div>':'')+
+      '<div class="use"><span class="lbl">Kontext:</span> '+esc(d.use)+'<span class="reg '+d.reg+'">'+REGNAME[d.reg]+'</span></div>'+
+      '<div class="qz"><button class="qbtn" onclick="this.parentNode.classList.toggle(\'open\')">✏️ Mini-Quiz</button>'+
+        '<div class="qbox"><div class="qq">Was bedeutet „'+esc(d.de)+'"?</div>'+oh+'<div class="fb"></div></div></div>'+
+    '</div></div>';
+}
+function qpick(btn,ok){
+  const box=btn.closest(".qbox"); if(box.dataset.done) return; box.dataset.done="1";
+  const fb=box.querySelector(".fb");
+  box.querySelectorAll(".opt").forEach(b=>{ b.onclick=null; if(b.getAttribute("onclick").indexOf(",1)")>0) b.classList.add("ok"); });
+  if(ok){fb.style.color="#2E7D32";fb.textContent="✓ Richtig! Sehr gut.";}
+  else{btn.classList.add("no");fb.style.color="#CC0000";fb.textContent="✗ Nicht ganz — die richtige Antwort ist grün markiert.";}
+}
+
+function renderBrowse(){
+  const el=document.getElementById("browse"); const list=filtered();
+  if(!list.length){el.innerHTML='<div class="empty">Keine Treffer. Suche oder Filter zurücksetzen.</div>';return;}
+  let h="";
+  Object.keys(THEMES).forEach(k=>{
+    const g=list.filter(d=>d.theme===k).sort((a,b)=>a.n-b.n);
+    if(!g.length)return;
+    h+='<div class="sec"><span class="bar" style="background:'+THEMES[k].c+'"></span><h2>'+esc(THEMES[k].l)+'</h2><span class="cnt">'+g.length+' Redewendungen</span></div>';
+    g.forEach(d=>h+=card(d));
+  });
+  el.innerHTML=h;
+}
+
+/* ---- flashcards ---- */
+let FCdeck=[], FCi=0, FCknown=0, FCflip=false;
+function startFlash(){
+  const base=filtered(); FCdeck=shuffle(base.slice()); FCi=0; FCknown=0; FCflip=false; renderFlash();
+}
+function renderFlash(){
+  const el=document.getElementById("flash");
+  if(!FCdeck.length){el.innerHTML='<div class="empty">Keine Karten. Filter zurücksetzen.</div>';return;}
+  if(FCi>=FCdeck.length){
+    el.innerHTML='<div class="fc-wrap"><div class="ex-result"><div class="big">'+FCknown+'/'+FCdeck.length+'</div>'+
+      '<div class="msg">Alle Karten durch! 🎉</div><button class="fc-known" style="border:none" onclick="startFlash()">Nochmal mischen</button></div></div>';return;
+  }
+  const d=FCdeck[FCi];
+  const front='<div class="lvlt" style="background:'+THEMES[d.theme].c+'">'+esc(THEMES[d.theme].l.split(" · ")[0])+' · '+d.lvl+'</div><div class="front">'+esc(d.de)+'</div><div class="hint">👆 zum Umdrehen tippen</div>';
+  const back='<div class="back"><div class="en">'+esc(d.en)+'</div><div class="gl">'+esc(d.lit)+'</div><div class="fa fa">'+esc(d.fa)+'</div></div>';
+  el.innerHTML='<div class="fc-wrap"><div class="fc-prog">Karte '+(FCi+1)+' / '+FCdeck.length+' &nbsp;·&nbsp; gewusst: <b>'+FCknown+'</b></div>'+
+    '<div class="fcard" onclick="flipFC()">'+(FCflip?back:front)+'</div>'+
+    '<div class="fc-btns"><button class="fc-again" onclick="rateFC(0)">↻ Nochmal</button><button class="fc-known" onclick="rateFC(1)">✓ Gewusst</button></div>'+
+    '<button class="fc-reset" onclick="startFlash()">Neu mischen</button></div>';
+}
+function flipFC(){FCflip=!FCflip;renderFlash();}
+function rateFC(known){
+  const d=FCdeck[FCi];
+  if(known){FCknown++;} else {FCdeck.push(d);} // missed cards come back at the end
+  FCi++; FCflip=false; renderFlash();
+}
+
+/* ---- exam ---- */
+let EXq=[], EXi=0, EXscore=0;
+function startExam(){ document.getElementById("exam").innerHTML=
+  '<div class="ex-wrap"><div class="ex-start"><h3>📝 Prüfungsmodus</h3>'+
+  '<p>Antworten sind verdeckt. Wähle die richtige Bedeutung. Wie viele Fragen?</p>'+
+  '<div class="ex-len"><button onclick="runExam(10)">10</button><button onclick="runExam(25)">25</button><button onclick="runExam('+DATA.length+')">Alle '+DATA.length+'</button></div></div></div>';
+}
+function runExam(n){
+  const pool=shuffle(DATA.slice()).slice(0,n);
+  EXq=pool.map(d=>{ const opts=shuffle([d.en].concat(sample(DATA.map(x=>x.en),3,d.en))); return {de:d.de,ans:d.en,opts:opts}; });
+  EXi=0; EXscore=0; renderExam();
+}
+function renderExam(){
+  const el=document.getElementById("exam");
+  if(EXi>=EXq.length){
+    const pct=Math.round(EXscore/EXq.length*100);
+    let msg = pct>=90?"Wahnsinn! Fast muttersprachlich. 🏆":pct>=70?"Stark! Das sitzt. 💪":pct>=50?"Solide — weiter üben! 📚":"Anfang gemacht — nochmal die Karteikarten! 🃏";
+    el.innerHTML='<div class="ex-wrap"><div class="ex-result"><div class="big">'+EXscore+'/'+EXq.length+'</div><div class="msg">'+msg+'</div>'+
+      '<button class="ex-next" style="display:inline-block;width:auto;padding:12px 26px" onclick="startExam()">Neue Prüfung</button></div></div>';return;
+  }
+  const q=EXq[EXi]; const prog=Math.round(EXi/EXq.length*100);
+  let oh=q.opts.map(o=>'<button class="opt" onclick="exPick(this)">'+esc(o)+'</button>').join("");
+  el.innerHTML='<div class="ex-wrap"><div class="ex-bar"><i style="width:'+prog+'%"></i></div>'+
+    '<div class="ex-meta"><span>Frage '+(EXi+1)+' / '+EXq.length+'</span><span>Punkte: '+EXscore+'</span></div>'+
+    '<div class="ex-q"><div class="qt">Was bedeutet diese Redewendung?</div><div class="qd">'+esc(q.de)+'</div>'+oh+
+    '<button class="ex-next" id="exnext" onclick="EXi++;renderExam()">Weiter →</button></div></div>';
+}
+function exPick(btn){
+  const q=EXq[EXi]; const box=btn.parentNode;
+  if(box.dataset.done) return; box.dataset.done="1";
+  const chosen=btn.textContent;
+  box.querySelectorAll(".opt").forEach(b=>{ b.onclick=null; if(b.textContent===q.ans) b.classList.add("ok"); });
+  if(chosen===q.ans){EXscore++;} else {btn.classList.add("no");}
+  document.getElementById("exnext").style.display="block";
+  if(EXi===EXq.length-1) document.getElementById("exnext").textContent="Ergebnis anzeigen →";
+}
+
+/* ---- mode switch ---- */
+function setMode(m){
+  MODE=m;
+  document.getElementById("browse").style.display=m==="browse"?"block":"none";
+  document.getElementById("flash").style.display=m==="cards"?"block":"none";
+  document.getElementById("exam").style.display=m==="exam"?"block":"none";
+  ["browse","cards","exam"].forEach(x=>document.getElementById("m-"+x).classList.toggle("on",x===m));
+  document.querySelector(".controls .search").style.display = (m==="exam")?"none":"block";
+  document.getElementById("chips").style.display = (m==="exam")?"none":"flex";
+  if(m==="cards") startFlash();
+  if(m==="exam") startExam();
+}
+
+buildChips(); renderBrowse();
+</script>
+</body>
+</html>
